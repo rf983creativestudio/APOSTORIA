@@ -1,39 +1,26 @@
-const readings={
-genesis:{title:"Genesis 1:1–5",verses:[
-["1","In the beginning God created the heaven and the earth."],
-["2","And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters."],
-["3","And God said, Let there be light: and there was light."],
-["4","And God saw the light, that it was good: and God divided the light from the darkness."],
-["5","And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day."]]},
-psalm:{title:"Psalm 23",verses:[
-["1","The LORD is my shepherd; I shall not want."],
-["2","He maketh me to lie down in green pastures: he leadeth me beside the still waters."],
-["3","He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake."],
-["4","Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."],
-["5","Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over."],
-["6","Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."]]},
-john1:{title:"John 1:1–5",verses:[
-["1","In the beginning was the Word, and the Word was with God, and the Word was God."],
-["2","The same was in the beginning with God."],
-["3","All things were made by him; and without him was not any thing made that was made."],
-["4","In him was life; and the life was the light of men."],
-["5","And the light shineth in darkness; and the darkness comprehended it not."]]},
-john3:{title:"John 3:16–17",verses:[
-["16","For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."],
-["17","For God sent not his Son into the world to condemn the world; but that the world through him might be saved."]]},
-romans:{title:"Romans 8:28–30",verses:[
-["28","And we know that all things work together for good to them that love God, to them who are the called according to his purpose."],
-["29","For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren."],
-["30","Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified."]]}
-};
-const select=document.getElementById("passage-select"),search=document.getElementById("passage-search"),title=document.getElementById("passage-title"),textBox=document.getElementById("passage-text"),status=document.getElementById("search-status");
-function render(){
- const key=select.value, reading=readings[key], term=search.value.trim().toLowerCase();
- title.textContent=reading.title;textBox.replaceChildren();
- const matches=reading.verses.filter(([n,t])=>!term||t.toLowerCase().includes(term)||(reading.title+" "+n).toLowerCase().includes(term));
- matches.forEach(([n,t])=>{const p=document.createElement("p");const num=document.createElement("sup");num.textContent=n;p.append(num,document.createTextNode(" "+t));textBox.append(p);});
- status.textContent=term?(matches.length?matches.length+" matching verse(s) in "+reading.title:"No matches in this passage. Try another passage."):"Showing "+reading.verses.length+" verses from "+reading.title+".";
+(() => {
+"use strict";
+const books=[{"name":"Genesis","file":"Genesis","chapters":50},{"name":"Exodus","file":"Exodus","chapters":40},{"name":"Leviticus","file":"Leviticus","chapters":27},{"name":"Numbers","file":"Numbers","chapters":36},{"name":"Deuteronomy","file":"Deuteronomy","chapters":34},{"name":"Joshua","file":"Joshua","chapters":24},{"name":"Judges","file":"Judges","chapters":21},{"name":"Ruth","file":"Ruth","chapters":4},{"name":"1 Samuel","file":"1 Samuel","chapters":31},{"name":"2 Samuel","file":"2 Samuel","chapters":24},{"name":"1 Kings","file":"1 Kings","chapters":22},{"name":"2 Kings","file":"2 Kings","chapters":25},{"name":"1 Chronicles","file":"1 Chronicles","chapters":29},{"name":"2 Chronicles","file":"2 Chronicles","chapters":36},{"name":"Ezra","file":"Ezra","chapters":10},{"name":"Nehemiah","file":"Nehemiah","chapters":13},{"name":"Esther","file":"Esther","chapters":10},{"name":"Job","file":"Job","chapters":42},{"name":"Psalms","file":"Psalms","chapters":150},{"name":"Proverbs","file":"Proverbs","chapters":31},{"name":"Ecclesiastes","file":"Ecclesiastes","chapters":12},{"name":"Song of Solomon","file":"Song of Solomon","chapters":8},{"name":"Isaiah","file":"Isaiah","chapters":66},{"name":"Jeremiah","file":"Jeremiah","chapters":52},{"name":"Lamentations","file":"Lamentations","chapters":5},{"name":"Ezekiel","file":"Ezekiel","chapters":48},{"name":"Daniel","file":"Daniel","chapters":12},{"name":"Hosea","file":"Hosea","chapters":14},{"name":"Joel","file":"Joel","chapters":3},{"name":"Amos","file":"Amos","chapters":9},{"name":"Obadiah","file":"Obadiah","chapters":1},{"name":"Jonah","file":"Jonah","chapters":4},{"name":"Micah","file":"Micah","chapters":7},{"name":"Nahum","file":"Nahum","chapters":3},{"name":"Habakkuk","file":"Habakkuk","chapters":3},{"name":"Zephaniah","file":"Zephaniah","chapters":3},{"name":"Haggai","file":"Haggai","chapters":2},{"name":"Zechariah","file":"Zechariah","chapters":14},{"name":"Malachi","file":"Malachi","chapters":4},{"name":"Matthew","file":"Matthew","chapters":28},{"name":"Mark","file":"Mark","chapters":16},{"name":"Luke","file":"Luke","chapters":24},{"name":"John","file":"John","chapters":21},{"name":"Acts","file":"Acts","chapters":28},{"name":"Romans","file":"Romans","chapters":16},{"name":"1 Corinthians","file":"1 Corinthians","chapters":16},{"name":"2 Corinthians","file":"2 Corinthians","chapters":13},{"name":"Galatians","file":"Galatians","chapters":6},{"name":"Ephesians","file":"Ephesians","chapters":6},{"name":"Philippians","file":"Philippians","chapters":4},{"name":"Colossians","file":"Colossians","chapters":4},{"name":"1 Thessalonians","file":"1 Thessalonians","chapters":5},{"name":"2 Thessalonians","file":"2 Thessalonians","chapters":3},{"name":"1 Timothy","file":"1 Timothy","chapters":6},{"name":"2 Timothy","file":"2 Timothy","chapters":4},{"name":"Titus","file":"Titus","chapters":3},{"name":"Philemon","file":"Philemon","chapters":1},{"name":"Hebrews","file":"Hebrews","chapters":13},{"name":"James","file":"James","chapters":5},{"name":"1 Peter","file":"1 Peter","chapters":5},{"name":"2 Peter","file":"2 Peter","chapters":3},{"name":"1 John","file":"1 John","chapters":5},{"name":"2 John","file":"2 John","chapters":1},{"name":"3 John","file":"3 John","chapters":1},{"name":"Jude","file":"Jude","chapters":1},{"name":"Revelation","file":"Revelation","chapters":22}];
+const source="https://raw.githubusercontent.com/renniemaharaj/kjv-bible/main/";
+const bookSelect=document.getElementById("book-select"),chapterSelect=document.getElementById("chapter-select"),search=document.getElementById("passage-search"),title=document.getElementById("passage-title"),textBox=document.getElementById("passage-text"),status=document.getElementById("search-status"),count=document.getElementById("verse-count"),prev=document.getElementById("previous-chapter"),next=document.getElementById("next-chapter");
+let activeBook=null,bookData=null,requestNumber=0;
+books.forEach((book,index)=>{const option=document.createElement("option");option.value=String(index);option.textContent=book.name;bookSelect.append(option);});
+function selectedBook(){return books[Number(bookSelect.value)]||books[0];}
+function setStatus(message){status.textContent=message;}
+function makeChapterOptions(book){chapterSelect.replaceChildren();for(let n=1;n<=book.chapters;n++){const o=document.createElement("option");o.value=String(n);o.textContent="Chapter "+n;chapterSelect.append(o);}}
+async function loadBook(){
+ const book=selectedBook(),ticket=++requestNumber;activeBook=book;bookData=null;makeChapterOptions(book);search.value="";title.textContent=book.name+" — loading";textBox.replaceChildren();const loading=document.createElement("p");loading.textContent="Loading "+book.name+"…";textBox.append(loading);setStatus("Fetching "+book.name+" from the KJV text repository…");count.textContent=book.chapters+" CHAPTERS";
+ try{const response=await fetch(source+encodeURIComponent(book.file)+".json");if(!response.ok)throw new Error("The text source returned HTTP "+response.status);const data=await response.json();if(ticket!==requestNumber)return;bookData=data;renderChapter();}
+ catch(error){if(ticket!==requestNumber)return;title.textContent=book.name;textBox.replaceChildren();const p=document.createElement("p");p.textContent="This book could not be loaded right now. Please check your connection and try selecting the book again.";textBox.append(p);setStatus("Unable to load the KJV text. "+error.message);prev.disabled=true;next.disabled=true;}
 }
-select.addEventListener("change",render);search.addEventListener("input",render);
-document.getElementById("search-clear").addEventListener("click",()=>{search.value="";render();search.focus();});
-render();
+function renderChapter(){
+ if(!bookData||!activeBook)return;const chapter=chapterSelect.value,verses=bookData[chapter];title.textContent=activeBook.name+" "+chapter;textBox.replaceChildren();
+ if(!verses){setStatus("This chapter is not available in the loaded source.");return;}
+ const term=search.value.trim().toLocaleLowerCase();let shown=0;
+ Object.keys(verses).sort((a,b)=>Number(a)-Number(b)).forEach(number=>{const verse=String(verses[number]);if(term&&!verse.toLocaleLowerCase().includes(term)&&!(activeBook.name+" "+chapter+":"+number).toLocaleLowerCase().includes(term))return;const p=document.createElement("p");const sup=document.createElement("sup");sup.textContent=number;p.append(sup,document.createTextNode(" "+verse));textBox.append(p);shown++;});
+ const total=Object.keys(verses).length;count.textContent=total+" VERSES";setStatus(term?shown+" matching verse(s) in "+activeBook.name+" "+chapter+".":activeBook.name+" "+chapter+" · "+total+" verses.");
+ const bookIndex=books.indexOf(activeBook),chapterNumber=Number(chapter);prev.disabled=bookIndex===0&&chapterNumber===1;next.disabled=bookIndex===books.length-1&&chapterNumber===activeBook.chapters;
+}
+function moveChapter(direction){let index=Number(bookSelect.value),chapter=Number(chapterSelect.value)+direction;if(chapter<1){if(index===0)return;index--;bookSelect.value=String(index);const b=selectedBook();chapter=b.chapters;}else if(chapter>selectedBook().chapters){if(index===books.length-1)return;index++;bookSelect.value=String(index);chapter=1;}if(index!==books.indexOf(activeBook)){loadBook().then(()=>{chapterSelect.value=String(chapter);renderChapter();});}else{chapterSelect.value=String(chapter);renderChapter();}}
+bookSelect.addEventListener("change",loadBook);chapterSelect.addEventListener("change",renderChapter);search.addEventListener("input",renderChapter);document.getElementById("search-clear").addEventListener("click",()=>{search.value="";renderChapter();search.focus();});prev.addEventListener("click",()=>moveChapter(-1));next.addEventListener("click",()=>moveChapter(1));loadBook();
+})();
