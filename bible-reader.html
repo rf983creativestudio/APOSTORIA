@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore selected passages from the King James Version Bible in the LUMENORA Scripture reader.">
+<title>Bible Reader — LUMENORA</title>
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">✦</span><span>LUMENORA<small>FAITH · KNOWLEDGE · HISTORY</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="main-nav"><a href="index.html#explore">Explore</a><a href="scriptures.html">Scriptures</a><a href="knowledge.html">Knowledge</a><a href="history.html">History</a><a href="resources.html">Resources</a></nav>
+</header>
+<main>
+<section class="page-hero"><p class="eyebrow">THE SCRIPTURE EXPERIENCE</p><h1>Bible Reader.</h1><p class="lead">Read and explore a growing selection of biblical passages. This first edition uses the King James Version (KJV).</p></section>
+<section class="reader-wrap">
+<div class="reader-toolbar">
+<label for="passage-select">Choose a passage</label>
+<select id="passage-select">
+<option value="genesis">Genesis 1:1–5</option><option value="psalm">Psalm 23</option><option value="john1">John 1:1–5</option><option value="john3">John 3:16–17</option><option value="romans">Romans 8:28–30</option>
+</select>
+<label for="passage-search">Search within available passages</label>
+<div class="reader-search"><input id="passage-search" type="search" placeholder="Search words or references…" autocomplete="off"><button id="search-clear" type="button" class="reader-clear">Clear</button></div>
+<p id="search-status" class="reader-status" aria-live="polite">Choose a passage to begin reading.</p>
+</div>
+<article class="scripture-panel" aria-live="polite">
+<div class="scripture-meta"><span>KING JAMES VERSION</span><span id="passage-count">SELECTED PASSAGES</span></div>
+<h2 id="passage-title">Genesis 1:1–5</h2>
+<div id="passage-text" class="scripture-text"></div>
+</article>
+<div class="reader-note"><strong>About this edition</strong><p>The King James Version (1611) is a historic English translation. This reader currently contains a small sample of passages, not the complete Bible. Chapter and verse wording is presented as a reading aid; consult a printed or critical edition for formal study. Bible canons and book arrangements differ across Christian traditions.</p></div>
+<p class="reader-back"><a href="scriptures.html">← Return to the Scriptures library</a></p>
+</section>
+</main>
+<footer class="site-footer"><div class="footer-bottom"><span>© <span id="year"></span> LUMENORA</span><span>Officially owned and developed by <strong>RF983 Creative Studios</strong>.</span></div></footer>
+<script src="assets/app.js"></script><script src="assets/bible-reader.js"></script>
+</body></html>
