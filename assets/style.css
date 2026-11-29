@@ -16,3 +16,6 @@
 .reader-note strong{color:var(--navy);font-weight:normal}.reader-note p{font-size:13px;color:var(--muted);margin:7px 0 0}
 .reader-back{margin-top:28px;font:12px Arial,sans-serif;color:var(--navy)}.reader-back a{border-bottom:1px solid var(--gold);padding-bottom:4px}
 @media(max-width:600px){.reader-wrap{padding:35px 18px 65px}.reader-toolbar{padding:18px}.scripture-text p{font-size:16px}.scripture-meta{font-size:8px}}
+
+/* Full Bible reader upgrade */
+.reader-select-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.reader-select-grid>div{display:grid;gap:8px}.reader-toolbar select{width:100%;min-height:46px;border:1px solid #d8d0c2;background:var(--paper);padding:11px 13px;color:var(--ink);font:14px Arial,sans-serif;border-radius:0}.reader-pagination{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:22px;margin-top:30px}.reader-pagination button{border:1px solid var(--gold);background:transparent;color:var(--navy);padding:12px 18px;font:12px Arial,sans-serif;cursor:pointer}.reader-pagination button:disabled{opacity:.35;cursor:not-allowed}.reader-note a{color:#806638;text-decoration:underline}@media(max-width:520px){.reader-select-grid{grid-template-columns:1fr}.reader-pagination button{padding:11px 13px}}
