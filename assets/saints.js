@@ -13,6 +13,2205 @@
     {name:"Teresa of Ávila",aliases:["Teresa of Jesus","Teresa Sánchez de Cepeda y Ahumada"],dates:"1515–1582 CE",origin:"Ávila, Castile, Spain",traditions:["Roman Catholic"],era:"Early modern",roles:["Mystic","Theologian","Founder"],recognition:"Canonised by the Roman Catholic Church in 1622; declared a Doctor of the Church in 1970",summary:"A Carmelite reformer and writer whose works on prayer and contemplative life became influential in Catholic spirituality. She helped establish the Discalced Carmelite reform.",history:"Her autobiographical and spiritual writings are important first-person sources, alongside records of her foundations and correspondence.",feast:"15 October in the Roman Catholic calendar",sources:[["Vatican: Dicastery for the Causes of Saints","https://www.vatican.va/roman_curia/congregations/csaints/index.htm"],["Vatican: Saints proclaimed during the pontificate of John Paul II","https://www.vatican.va/news_services/liturgy/saints/index_saints_en.html"]]},
     {name:"Kateri Tekakwitha",aliases:["Lily of the Mohawks"],dates:"1656–1680 CE",origin:"Ossernenon / Mohawk country; later Kahnawà:ke",traditions:["Roman Catholic"],era:"Modern",roles:["Missionary","Lay Christian"],recognition:"Canonised by the Roman Catholic Church in 2012",summary:"A Mohawk woman who became Christian in the seventeenth century and lived in the community at Kahnawà:ke. Her life is remembered in Catholic communities, especially in North America.",history:"Her story is documented through early missionary records and later biographies. Accounts should be read with attention to Indigenous history, colonial context and the limits of surviving sources.",feast:"14 July in the Roman Catholic calendar in the United States and Canada",sources:[["Vatican: Dicastery for the Causes of Saints","https://www.vatican.va/roman_curia/congregations/csaints/index.htm"],["Vatican: Saints proclaimed during the pontificate of John Paul II","https://www.vatican.va/news_services/liturgy/saints/index_saints_en.html"]]}
   ];
+  records.push(...[
+  {
+    "name": "Ignatius of Antioch",
+    "aliases": [],
+    "dates": "c. 35–108/140",
+    "origin": "Antioch, Syria",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Martyr",
+      "Church Father"
+    ],
+    "recognition": "Traditionally remembered as a martyr; details of his journey to Rome come chiefly from early Christian accounts.",
+    "summary": "An early bishop whose letters are among the earliest surviving Christian writings outside the New Testament.",
+    "history": "His letters discuss church unity, Eucharistic practice and martyrdom. The exact chronology of his death remains debated.",
+    "feast": "17 October",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Polycarp of Smyrna",
+    "aliases": [],
+    "dates": "c. 69–155/156",
+    "origin": "Smyrna, Asia Minor",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Martyr",
+      "Church Father"
+    ],
+    "recognition": "Venerated as a martyr across ancient Christian traditions.",
+    "summary": "Bishop of Smyrna and a major link between the apostolic generation and second-century Christianity.",
+    "history": "The Martyrdom of Polycarp is an early account of Christian martyrdom; its literary and historical features are studied by scholars.",
+    "feast": "23 February (many calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Justin Martyr",
+    "aliases": [],
+    "dates": "c. 100–165",
+    "origin": "Flavia Neapolis, Roman Palestine",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Apologist",
+      "Martyr",
+      "Theologian"
+    ],
+    "recognition": "Tradition remembers his execution in Rome; the account is preserved in the Martyrdom of Justin.",
+    "summary": "Christian philosopher and apologist whose surviving works explain Christian belief and worship to a Greco-Roman audience.",
+    "history": "His First Apology and Dialogue with Trypho are important second-century Christian texts.",
+    "feast": "1 June (Western); 1 June (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Irenaeus of Lyons",
+    "aliases": [],
+    "dates": "c. 130–c. 202",
+    "origin": "Asia Minor; Lyons, Gaul",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Recognised as a saint in Catholic and Orthodox traditions; declared Doctor of the Church in 2022 by the Catholic Church.",
+    "summary": "Bishop and theologian known for Against Heresies and his defence of what he understood as apostolic teaching.",
+    "history": "His surviving writings are major sources for second-century Christian diversity, scriptural interpretation and church identity.",
+    "feast": "28 June (Catholic); 23 August (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Perpetua",
+    "aliases": [],
+    "dates": "d. 203",
+    "origin": "Carthage, Roman North Africa",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Martyr",
+      "Biblical-era witness"
+    ],
+    "recognition": "Venerated as a martyr; the account is an important early Christian martyr text.",
+    "summary": "A young Christian woman whose prison diary forms part of the early account of the martyrs of Carthage.",
+    "history": "The Passion of Perpetua and Felicity contains first-person material attributed to Perpetua and an editor's narrative; its transmission is studied critically.",
+    "feast": "7 March",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Felicity of Carthage",
+    "aliases": [],
+    "dates": "d. 203",
+    "origin": "Carthage, Roman North Africa",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Martyr"
+    ],
+    "recognition": "Venerated as a martyr with Perpetua; details derive from the early passion narrative.",
+    "summary": "A Christian woman executed with Perpetua and other companions in Carthage.",
+    "history": "Her story is preserved in the Passion of Perpetua and Felicity, which reports her imprisonment, childbirth and execution.",
+    "feast": "7 March",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Cyprian of Carthage",
+    "aliases": [],
+    "dates": "c. 210–258",
+    "origin": "Carthage, Roman North Africa",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Martyr",
+      "Church Father"
+    ],
+    "recognition": "Executed during the persecution under Valerian; widely venerated as a martyr.",
+    "summary": "Bishop and writer whose letters illuminate church organisation, persecution and debates over reconciliation.",
+    "history": "His letters and treatises are primary sources for third-century North African Christianity.",
+    "feast": "16 September (many calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Lawrence of Rome",
+    "aliases": [],
+    "dates": "d. 258",
+    "origin": "Rome, Roman Empire",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Deacon",
+      "Martyr"
+    ],
+    "recognition": "Widely venerated in Western Christianity; later narratives are not all equally historical.",
+    "summary": "A Roman deacon remembered for service to the poor and his martyrdom during the Valerian persecution.",
+    "history": "Early evidence for Lawrence is limited; later accounts add dramatic details that should be identified as tradition.",
+    "feast": "10 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Agnes of Rome",
+    "aliases": [],
+    "dates": "late 3rd–early 4th century (traditional)",
+    "origin": "Rome",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Martyr"
+    ],
+    "recognition": "Venerated as a martyr; biographical details beyond early evidence remain uncertain.",
+    "summary": "A young Roman Christian woman honoured from antiquity as a martyr.",
+    "history": "Early liturgical and archaeological evidence supports an ancient cult; detailed narratives of her trial and death are later and vary.",
+    "feast": "21 January",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Lucy of Syracuse",
+    "aliases": [],
+    "dates": "d. traditionally 304",
+    "origin": "Syracuse, Sicily",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Martyr"
+    ],
+    "recognition": "Venerated in Catholic and Orthodox traditions; historical details are partly uncertain.",
+    "summary": "An early Christian martyr whose veneration spread widely around the Mediterranean.",
+    "history": "Her cult is ancient, but surviving passiones contain legendary elements and should not be treated as contemporary court records.",
+    "feast": "13 December",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "George of Lydda",
+    "aliases": [],
+    "dates": "traditional 3rd–4th century",
+    "origin": "Lydda, Roman Palestine",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Martyr",
+      "Soldier (traditional)"
+    ],
+    "recognition": "Venerated across many Christian traditions; legendary episodes are clearly distinguished from historical evidence.",
+    "summary": "A widely venerated martyr associated with Lydda; the dragon story is a later symbolic legend.",
+    "history": "The historical evidence for his life is sparse. The dragon narrative belongs to later hagiographic tradition, not verified biography.",
+    "feast": "23 April (Western); 23 April / 6 May (some Orthodox calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Helena",
+    "aliases": [],
+    "dates": "c. 248–c. 330",
+    "origin": "Roman Empire; associated with Constantinople and Jerusalem",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Empress",
+      "Pilgrim"
+    ],
+    "recognition": "Venerated as a saint in Eastern Christianity and honoured in parts of Western Christianity.",
+    "summary": "Mother of Constantine I, remembered for her Christian patronage and pilgrimage to Jerusalem.",
+    "history": "Eusebius and later historians discuss Helena; claims about specific discoveries at Jerusalem developed in later traditions.",
+    "feast": "18 August (Western); 21 May (Orthodox with Constantine)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Monica of Hippo",
+    "aliases": [],
+    "dates": "c. 331–387",
+    "origin": "Thagaste and Ostia, Roman North Africa",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Lay Christian"
+    ],
+    "recognition": "Venerated in Catholic and Orthodox traditions.",
+    "summary": "Mother of Augustine of Hippo, known especially through Augustine's Confessions.",
+    "history": "Augustine's Confessions is the principal near-contemporary source for Monica's life and influence.",
+    "feast": "27 August (Western); 4 May (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Augustine of Hippo",
+    "aliases": [],
+    "dates": "354–430",
+    "origin": "Thagaste; Hippo, Roman North Africa",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Recognised as a saint and major Church Father; Catholic Doctor of the Church.",
+    "summary": "Bishop and prolific writer whose works shaped Western Christian theology, philosophy and biblical interpretation.",
+    "history": "His Confessions, City of God, sermons and letters are indispensable primary sources; his influence is interpreted differently across traditions.",
+    "feast": "28 August (Western); 15 June (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Jerome",
+    "aliases": [],
+    "dates": "c. 347–420",
+    "origin": "Stridon; Bethlehem",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Translator",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Venerated as a saint; Catholic Doctor of the Church.",
+    "summary": "Scholar and ascetic best known for translating much of the Bible into Latin in the work later called the Vulgate.",
+    "history": "His letters, biblical commentaries and prefaces are primary sources for late antique scholarship and ascetic life.",
+    "feast": "30 September",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Ambrose of Milan",
+    "aliases": [],
+    "dates": "c. 339–397",
+    "origin": "Trier; Milan",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Venerated as a saint and Doctor of the Church in Catholic tradition; honoured in Eastern calendars.",
+    "summary": "Bishop of Milan, influential preacher and writer who played a major role in fourth-century church and imperial affairs.",
+    "history": "His sermons, letters and treatises, alongside contemporary accounts, document his theological and political influence.",
+    "feast": "7 December",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Gregory the Great",
+    "aliases": [],
+    "dates": "c. 540–604",
+    "origin": "Rome",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Pope",
+      "Theologian",
+      "Missionary"
+    ],
+    "recognition": "Venerated as a saint in Catholic and Orthodox traditions; one of the Latin Doctors.",
+    "summary": "Bishop of Rome whose pastoral writings, liturgical influence and mission to the Anglo-Saxons shaped medieval Christianity.",
+    "history": "His letters, Pastoral Rule and Dialogues are key sources; later stories about him require source criticism.",
+    "feast": "3 September (Western); 12 March (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Benedict of Nursia",
+    "aliases": [],
+    "dates": "c. 480–547",
+    "origin": "Nursia and Monte Cassino, Italy",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Monastic founder"
+    ],
+    "recognition": "Venerated in Catholic and Orthodox traditions; patron of Europe in Catholic tradition.",
+    "summary": "Monastic leader traditionally associated with the Rule of Saint Benedict, a foundational text for Western monastic life.",
+    "history": "The principal early narrative is Gregory the Great's Dialogues, written decades after Benedict's lifetime; the Rule is the key textual witness.",
+    "feast": "11 July (Western)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Scholastica",
+    "aliases": [],
+    "dates": "c. 480–543",
+    "origin": "Central Italy; traditionally Monte Cassino region",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Monastic"
+    ],
+    "recognition": "Venerated in Catholic and Orthodox traditions.",
+    "summary": "A consecrated woman traditionally identified as Benedict of Nursia's sister and associated with early Benedictine monastic memory.",
+    "history": "Her surviving biography comes chiefly from Gregory the Great's Dialogues, a later hagiographic account.",
+    "feast": "10 February",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Patrick of Ireland",
+    "aliases": [],
+    "dates": "5th century",
+    "origin": "Roman Britain; Ireland",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Missionary"
+    ],
+    "recognition": "Venerated as a saint in Irish and wider Christian traditions.",
+    "summary": "Christian missionary and bishop associated with the development of Christianity in Ireland.",
+    "history": "Patrick's Confessio and Letter to the soldiers of Coroticus are first-person sources; later legends should be distinguished from them.",
+    "feast": "17 March",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Brigid of Kildare",
+    "aliases": [],
+    "dates": "c. 5th–6th century",
+    "origin": "Kildare, Ireland",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Monastic founder"
+    ],
+    "recognition": "Venerated in Irish Christianity; some biographical details and stories remain debated.",
+    "summary": "Irish abbess and figure of early Irish Christianity, associated with Kildare and a major monastic community.",
+    "history": "Early lives were written after her lifetime and blend memory, local tradition and hagiographic motifs.",
+    "feast": "1 February",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Columba of Iona",
+    "aliases": [],
+    "dates": "521–597",
+    "origin": "Donegal, Ireland; Iona, Scotland",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Monastic founder",
+      "Missionary"
+    ],
+    "recognition": "Venerated as a saint in Irish and Scottish traditions and beyond.",
+    "summary": "Irish monastic founder who established the community on Iona, influential in the Christianisation of parts of northern Britain.",
+    "history": "Adomnán's Life of Columba, written about a century later, is the principal narrative source and must be read as hagiography.",
+    "feast": "9 June",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Bede the Venerable",
+    "aliases": [],
+    "dates": "c. 673–735",
+    "origin": "Northumbria, England",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Monk",
+      "Historian",
+      "Theologian"
+    ],
+    "recognition": "Venerated as a saint; declared Doctor of the Church by the Catholic Church in 1899.",
+    "summary": "English monk and scholar whose Ecclesiastical History of the English People is a major source for early medieval Britain.",
+    "history": "His surviving historical, biblical and scientific works provide unusually rich evidence for his scholarship and world.",
+    "feast": "25 May",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Boniface",
+    "aliases": [],
+    "dates": "c. 675–754",
+    "origin": "Wessex, England; Frisia and Germania",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Bishop",
+      "Missionary"
+    ],
+    "recognition": "Venerated as a martyr after his death in Frisia; widely honoured in Western Christianity.",
+    "summary": "Anglo-Saxon missionary and church organiser associated with the spread and reorganisation of Christianity in parts of central Europe.",
+    "history": "His letters and contemporary correspondence are valuable sources for missionary activity and church politics.",
+    "feast": "5 June",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Anselm of Canterbury",
+    "aliases": [],
+    "dates": "c. 1033–1109",
+    "origin": "Aosta; Bec; Canterbury",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Archbishop",
+      "Theologian"
+    ],
+    "recognition": "Canonised in the Roman Catholic Church; also commemorated in Anglican calendars.",
+    "summary": "Archbishop and theologian known for works including Proslogion and Cur Deus Homo.",
+    "history": "His writings and correspondence provide direct evidence for his theology and conflicts over church authority.",
+    "feast": "21 April",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Bernard of Clairvaux",
+    "aliases": [],
+    "dates": "1090–1153",
+    "origin": "Fontaines-lès-Dijon; Clairvaux, France",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Monk",
+      "Theologian",
+      "Mystic"
+    ],
+    "recognition": "Canonised in 1174; declared Doctor of the Church in 1830 by the Catholic Church.",
+    "summary": "Cistercian abbot, preacher and influential spiritual writer who helped shape twelfth-century religious life.",
+    "history": "His sermons, letters and treatises are primary sources; his role in crusading and church politics is studied critically.",
+    "feast": "20 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Hildegard of Bingen",
+    "aliases": [],
+    "dates": "1098–1179",
+    "origin": "Rhineland, Holy Roman Empire",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Abbess",
+      "Theologian",
+      "Mystic",
+      "Composer"
+    ],
+    "recognition": "Canonised and declared Doctor of the Church by the Catholic Church in 2012; commemorated in Anglican calendars.",
+    "summary": "Benedictine abbess, visionary writer, composer and natural-world observer whose works span theology, music and medicine.",
+    "history": "Her books, letters, songs and correspondence survive in substantial form and are central sources for her life and thought.",
+    "feast": "17 September",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Dominic de Guzmán",
+    "aliases": [],
+    "dates": "c. 1170–1221",
+    "origin": "Caleruega; Toulouse; Bologna",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Founder",
+      "Preacher"
+    ],
+    "recognition": "Canonised in 1234 by Pope Gregory IX.",
+    "summary": "Founder of the Order of Preachers, commonly known as the Dominicans, focused on preaching and study.",
+    "history": "Early Dominican sources and contemporary documents provide evidence; later narratives require contextual reading.",
+    "feast": "8 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Clare of Assisi",
+    "aliases": [],
+    "dates": "1194–1253",
+    "origin": "Assisi, Italy",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Monastic founder"
+    ],
+    "recognition": "Canonised in 1255.",
+    "summary": "Founder of the Poor Ladies, later known as the Poor Clares, and close collaborator in the Franciscan movement.",
+    "history": "Her surviving writings, especially the Rule and Testament, are important first-person sources.",
+    "feast": "11 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Anthony of Padua",
+    "aliases": [],
+    "dates": "1195–1231",
+    "origin": "Lisbon; Padua",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Franciscan",
+      "Preacher",
+      "Theologian"
+    ],
+    "recognition": "Canonised in 1232, less than a year after his death.",
+    "summary": "Franciscan friar and preacher known for biblical teaching and influence across medieval Catholicism.",
+    "history": "His sermons are primary textual witnesses; many popular stories and patronage legends developed later.",
+    "feast": "13 June",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Thomas Aquinas",
+    "aliases": [],
+    "dates": "1225–1274",
+    "origin": "Roccasecca; Paris; Naples",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Theologian",
+      "Philosopher"
+    ],
+    "recognition": "Canonised in 1323; declared Doctor of the Church in 1567.",
+    "summary": "Dominican theologian whose Summa Theologiae and other works became central to Catholic scholastic theology.",
+    "history": "His extensive surviving works are primary sources; his thought has influenced many later Christian traditions and philosophical debates.",
+    "feast": "28 January",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Catherine of Siena",
+    "aliases": [],
+    "dates": "1347–1380",
+    "origin": "Siena, Italy; Rome",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Mystic",
+      "Theologian"
+    ],
+    "recognition": "Canonised in 1461; declared Doctor of the Church in 1970.",
+    "summary": "Dominican tertiary, spiritual writer and influential participant in the religious and political life of fourteenth-century Italy.",
+    "history": "Her letters, Dialogue and accounts by contemporaries are major sources, though hagiographic framing remains important.",
+    "feast": "29 April",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Joan of Arc",
+    "aliases": [],
+    "dates": "c. 1412–1431",
+    "origin": "Domrémy; Rouen, France",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Military figure",
+      "Mystic"
+    ],
+    "recognition": "Her conviction was annulled in 1456; canonised by the Catholic Church in 1920.",
+    "summary": "French teenager who said she experienced divine guidance and became a central figure in the Hundred Years' War.",
+    "history": "Trial and rehabilitation records are unusually rich primary sources, allowing detailed historical study.",
+    "feast": "30 May",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Cyril",
+    "aliases": [],
+    "dates": "c. 827–869",
+    "origin": "Thessalonica; Moravia; Rome",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Missionary",
+      "Translator"
+    ],
+    "recognition": "Venerated with Methodius; co-patron of Europe in Catholic tradition.",
+    "summary": "Missionary and scholar who, with his brother Methodius, helped develop Slavic Christian literary and liturgical traditions.",
+    "history": "Slavonic lives and historical records preserve their mission; the precise history of the Glagolitic and Cyrillic scripts is complex.",
+    "feast": "14 February (with Methodius in Western calendar)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Methodius",
+    "aliases": [],
+    "dates": "c. 815–885",
+    "origin": "Thessalonica; Moravia; Pannonia",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Missionary",
+      "Bishop"
+    ],
+    "recognition": "Venerated with Cyril in Catholic and Orthodox traditions.",
+    "summary": "Missionary and archbishop who worked with Cyril in translating Christian texts and establishing Slavic-language worship.",
+    "history": "Medieval Slavonic lives and papal correspondence are key sources for his work and conflicts.",
+    "feast": "6 April (Orthodox); 14 February (Western with Cyril)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Olga of Kyiv",
+    "aliases": [],
+    "dates": "c. 890–969",
+    "origin": "Kyiv, Kyivan Rus'",
+    "traditions": [
+      "Eastern Orthodox"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Ruler",
+      "Christian convert"
+    ],
+    "recognition": "Venerated as a saint in Eastern Orthodoxy; called Equal-to-the-Apostles.",
+    "summary": "Ruler of Kyiv who adopted Christianity before the Christianisation of Rus' under her grandson Vladimir.",
+    "history": "The Primary Chronicle and Byzantine sources offer important but not neutral accounts of her conversion and diplomacy.",
+    "feast": "11 July",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Vladimir of Kyiv",
+    "aliases": [],
+    "dates": "c. 958–1015",
+    "origin": "Kyiv, Kyivan Rus'",
+    "traditions": [
+      "Eastern Orthodox"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Ruler",
+      "Christian convert"
+    ],
+    "recognition": "Venerated in Eastern Orthodoxy as Equal-to-the-Apostles.",
+    "summary": "Grand Prince of Kyiv associated with the Christianisation of Kyivan Rus' in the late tenth century.",
+    "history": "The Primary Chronicle and Byzantine accounts describe his conversion and baptism, though details are shaped by later political and religious memory.",
+    "feast": "15 July",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Catherine of Genoa",
+    "aliases": [],
+    "dates": "1447–1510",
+    "origin": "Genoa, Italy",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Mystic",
+      "Lay Christian"
+    ],
+    "recognition": "Canonised in 1737.",
+    "summary": "Italian mystic known for writings on purgation, spiritual transformation and service to the sick.",
+    "history": "Her writings and early biographies are important sources; editorial mediation in their transmission should be noted.",
+    "feast": "15 September",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Ignatius of Loyola",
+    "aliases": [],
+    "dates": "1491–1556",
+    "origin": "Basque Country; Rome",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Founder",
+      "Theologian",
+      "Missionary"
+    ],
+    "recognition": "Canonised in 1622.",
+    "summary": "Founder of the Society of Jesus and author of the Spiritual Exercises, influential in Catholic education and missions.",
+    "history": "His Autobiography, Spiritual Diary and letters, together with early Jesuit sources, document his life and work.",
+    "feast": "31 July",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Francis Xavier",
+    "aliases": [],
+    "dates": "1506–1552",
+    "origin": "Navarre; India; Japan; Sancian",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Missionary",
+      "Jesuit"
+    ],
+    "recognition": "Canonised in 1622; named patron of missions in Catholic tradition.",
+    "summary": "Jesuit missionary whose work connected Catholic missions in India, Southeast Asia and Japan.",
+    "history": "His extensive surviving letters are primary sources; they also reveal the colonial and intercultural context of early modern missions.",
+    "feast": "3 December",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Teresa of Calcutta",
+    "aliases": [],
+    "dates": "1910–1997",
+    "origin": "Skopje; Kolkata, India",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Founder",
+      "Missionary"
+    ],
+    "recognition": "Canonised by the Catholic Church in 2016.",
+    "summary": "Founder of the Missionaries of Charity, known for work with people experiencing poverty and illness in Kolkata and elsewhere.",
+    "history": "Her letters and institutional records document her work; historical assessments also include critical debate about care practices and public claims.",
+    "feast": "5 September",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Oscar Romero",
+    "aliases": [],
+    "dates": "1917–1980",
+    "origin": "Ciudad Barrios; San Salvador, El Salvador",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Archbishop",
+      "Martyr"
+    ],
+    "recognition": "Canonised by the Catholic Church in 2018; recognised as a martyr; commemorated in Anglican traditions.",
+    "summary": "Archbishop of San Salvador who publicly criticised violence and injustice during El Salvador's civil conflict and was assassinated while celebrating Mass.",
+    "history": "Homilies, pastoral letters, commission reports and historical scholarship document his public witness and assassination.",
+    "feast": "24 March",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Maximilian Kolbe",
+    "aliases": [],
+    "dates": "1894–1941",
+    "origin": "Zduńska Wola, Poland; Auschwitz",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Franciscan",
+      "Martyr"
+    ],
+    "recognition": "Canonised in 1982; recognised as a martyr of charity by the Catholic Church.",
+    "summary": "Conventual Franciscan priest who died at Auschwitz after volunteering to take the place of another prisoner condemned to death.",
+    "history": "Survivor testimony and camp records support the central account; details should be drawn from reliable historical documentation.",
+    "feast": "14 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Edith Stein (Teresa Benedicta of the Cross)",
+    "aliases": [],
+    "dates": "1891–1942",
+    "origin": "Breslau; Auschwitz",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Philosopher",
+      "Martyr",
+      "Carmelite"
+    ],
+    "recognition": "Canonised in 1998; recognised as a martyr by the Catholic Church.",
+    "summary": "Jewish-born philosopher who became Catholic, entered the Discalced Carmelites and was murdered at Auschwitz.",
+    "history": "Her philosophical works, letters and autobiographical writings are substantial sources; her death must be understood within the Holocaust.",
+    "feast": "9 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Josephine Bakhita",
+    "aliases": [],
+    "dates": "c. 1869–1947",
+    "origin": "Darfur, Sudan; Italy",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Religious sister"
+    ],
+    "recognition": "Canonised in 2000.",
+    "summary": "Sudanese-born Canossian sister whose life included enslavement, emancipation and religious vocation in Italy.",
+    "history": "Her autobiographical testimony and early biographies are sources; accounts must be read with care regarding colonial-era language and the trauma of enslavement.",
+    "feast": "8 February",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Andrew Kim Taegon",
+    "aliases": [],
+    "dates": "1821–1846",
+    "origin": "Korea",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Priest",
+      "Martyr"
+    ],
+    "recognition": "Canonised in 1984 with Korean martyrs.",
+    "summary": "First Korean-born Catholic priest, executed during the nineteenth-century persecutions in Korea.",
+    "history": "Korean Catholic historical records and martyr accounts document his ministry and execution.",
+    "feast": "20 September",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Paul Miki",
+    "aliases": [],
+    "dates": "c. 1564–1597",
+    "origin": "Japan",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Jesuit",
+      "Martyr"
+    ],
+    "recognition": "Canonised in 1862 with the Twenty-Six Martyrs of Japan.",
+    "summary": "Japanese Jesuit brother and preacher executed with companions in Nagasaki in 1597.",
+    "history": "Contemporary Jesuit reports and Japanese historical context are important sources; the group included clergy and lay Christians.",
+    "feast": "6 February",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Lorenzo Ruiz",
+    "aliases": [],
+    "dates": "c. 1600–1637",
+    "origin": "Manila; Okinawa; Nagasaki",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Lay Christian",
+      "Martyr"
+    ],
+    "recognition": "Canonised in 1987.",
+    "summary": "Filipino layman who died in the persecution of Christians in Japan and is honoured as the first Filipino saint.",
+    "history": "Mission records and martyr accounts provide evidence for his journey and death; some personal details remain uncertain.",
+    "feast": "28 September",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Nino of Georgia",
+    "aliases": [],
+    "dates": "4th century (traditional)",
+    "origin": "Cappadocia; Iberia / Georgia",
+    "traditions": [
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Missionary"
+    ],
+    "recognition": "Venerated in the Georgian Orthodox Church and wider Eastern Christianity.",
+    "summary": "Female missionary traditionally associated with the Christianisation of the Kingdom of Iberia in the fourth century.",
+    "history": "Georgian historical chronicles and later hagiographies preserve her story; dates and narrative details are not independently secure.",
+    "feast": "14 January (Georgian tradition)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Seraphim of Sarov",
+    "aliases": [],
+    "dates": "1754–1833",
+    "origin": "Kursk; Sarov, Russia",
+    "traditions": [
+      "Eastern Orthodox"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Monk",
+      "Mystic"
+    ],
+    "recognition": "Canonised by the Russian Orthodox Church in 1903.",
+    "summary": "Russian Orthodox monk and spiritual elder remembered for teachings on prayer, humility and the acquisition of the Holy Spirit.",
+    "history": "Contemporary accounts and later biographies preserve his teachings; miracle narratives should be identified as devotional tradition.",
+    "feast": "2 January; 19 July (Orthodox calendar)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Silouan the Athonite",
+    "aliases": [],
+    "dates": "1866–1938",
+    "origin": "Russia; Mount Athos, Greece",
+    "traditions": [
+      "Eastern Orthodox"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Monk",
+      "Mystic"
+    ],
+    "recognition": "Canonised by the Ecumenical Patriarchate in 1987.",
+    "summary": "Russian monk of Mount Athos whose spiritual writings became influential in modern Orthodox theology.",
+    "history": "His notes, preserved and edited by his disciple Sophrony, are key sources; the editorial history matters.",
+    "feast": "24 September",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Maria Skobtsova",
+    "aliases": [],
+    "dates": "1891–1945",
+    "origin": "Riga; Paris; Ravensbrück",
+    "traditions": [
+      "Eastern Orthodox"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Monastic",
+      "Martyr",
+      "Social activist"
+    ],
+    "recognition": "Canonised by the Ecumenical Patriarchate in 2004 as a martyr and saint.",
+    "summary": "Russian Orthodox nun in Paris who served refugees and vulnerable people and died at Ravensbrück concentration camp.",
+    "history": "Her writings, correspondence and Holocaust-era records document her life and work.",
+    "feast": "20 July",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Moses the Black",
+    "aliases": [],
+    "dates": "d. c. 405",
+    "origin": "Egyptian desert",
+    "traditions": [
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Monk",
+      "Desert Father"
+    ],
+    "recognition": "Venerated in Coptic and other Orthodox traditions.",
+    "summary": "Desert monastic remembered in Egyptian and wider Christian traditions for repentance, spiritual discipline and leadership.",
+    "history": "His sayings are preserved in the Apophthegmata Patrum; later narrative details should be treated as monastic tradition.",
+    "feast": "28 August (many calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Mary MacKillop",
+    "aliases": [],
+    "dates": "1842–1909",
+    "origin": "Melbourne and Sydney, Australia",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Founder",
+      "Educator"
+    ],
+    "recognition": "Canonised in 2010; first Australian canonised saint.",
+    "summary": "Australian religious sister who co-founded the Sisters of St Joseph of the Sacred Heart and worked in education.",
+    "history": "Letters, institutional records and contemporary accounts document her foundations and conflicts with church authorities.",
+    "feast": "8 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Elizabeth Ann Seton",
+    "aliases": [],
+    "dates": "1774–1821",
+    "origin": "New York; Emmitsburg, United States",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Founder",
+      "Educator"
+    ],
+    "recognition": "Canonised in 1975; first native-born United States citizen canonised by the Catholic Church.",
+    "summary": "Founder of the Sisters of Charity of St Joseph and a pioneer of Catholic education in the United States.",
+    "history": "Her letters, journals and institutional records provide extensive evidence for her life and work.",
+    "feast": "4 January",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Damien of Molokai",
+    "aliases": [],
+    "dates": "1840–1889",
+    "origin": "Tremelo, Belgium; Molokai, Hawaiʻi",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Missionary",
+      "Priest"
+    ],
+    "recognition": "Canonised in 2009.",
+    "summary": "Belgian priest who served people with Hansen's disease in the Kalaupapa settlement on Molokai.",
+    "history": "Letters and contemporary records document his ministry; modern accounts should respect the agency and voices of people with Hansen's disease.",
+    "feast": "10 May",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "John Henry Newman",
+    "aliases": [],
+    "dates": "1801–1890",
+    "origin": "London; Oxford; Birmingham, England",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Theologian",
+      "Cardinal"
+    ],
+    "recognition": "Canonised in 2019; declared Doctor of the Church in 2025 by the Catholic Church.",
+    "summary": "English theologian whose movement from Anglicanism to Catholicism and writings on conscience, education and doctrine shaped modern Christianity.",
+    "history": "His extensive published works, sermons, diaries and correspondence are primary sources.",
+    "feast": "9 October",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Elizabeth of Hungary",
+    "aliases": [],
+    "dates": "1207–1231",
+    "origin": "Hungary; Thuringia; Marburg",
+    "traditions": [
+      "Roman Catholic",
+      "Anglican"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Lay Christian",
+      "Charitable service"
+    ],
+    "recognition": "Canonised in 1235.",
+    "summary": "Hungarian princess and landgravine remembered for charitable care of the poor and sick.",
+    "history": "Contemporary accounts and early vitae preserve her charitable work, though miracle narratives belong to hagiographic tradition.",
+    "feast": "17 November",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Rita of Cascia",
+    "aliases": [],
+    "dates": "c. 1381–1457",
+    "origin": "Roccaporena; Cascia, Italy",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Augustinian",
+      "Lay Christian"
+    ],
+    "recognition": "Canonised in 1900; widely venerated in Catholic popular devotion.",
+    "summary": "Augustinian religious remembered for perseverance, prayer and service amid family and community hardship.",
+    "history": "Early biographical sources are limited and later devotional accounts expanded many details.",
+    "feast": "22 May",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Martin de Porres",
+    "aliases": [],
+    "dates": "1579–1639",
+    "origin": "Lima, Peru",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Dominican",
+      "Lay brother"
+    ],
+    "recognition": "Canonised in 1962.",
+    "summary": "Peruvian Dominican lay brother known for care of the sick, poor and marginalised in colonial Lima.",
+    "history": "Convent records and early biographies provide evidence; narratives of miracles and animal stories are devotional traditions.",
+    "feast": "3 November",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Rose of Lima",
+    "aliases": [],
+    "dates": "1586–1617",
+    "origin": "Lima, Peru",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Lay Dominican",
+      "Mystic"
+    ],
+    "recognition": "Canonised in 1671; first person born in the Americas canonised by the Catholic Church.",
+    "summary": "Peruvian lay Dominican remembered for prayer, care of the poor and a demanding ascetic life.",
+    "history": "Witness testimony and canonisation-process records document her life, alongside devotional narratives shaped by early modern ideals.",
+    "feast": "23 August",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Kuriakose Elias Chavara",
+    "aliases": [],
+    "dates": "1805–1871",
+    "origin": "Kainakary, Kerala, India",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Priest",
+      "Founder",
+      "Educator"
+    ],
+    "recognition": "Canonised by the Catholic Church in 2014.",
+    "summary": "Syro-Malabar Catholic priest and co-founder of the Carmelites of Mary Immaculate, influential in education and social reform in Kerala.",
+    "history": "His writings, letters and congregational records are key sources; his work belongs within the history of the Syro-Malabar Church and Kerala society.",
+    "feast": "3 January",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Alphonsa of the Immaculate Conception",
+    "aliases": [],
+    "dates": "1910–1946",
+    "origin": "Kudamaloor; Bharananganam, Kerala, India",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Modern",
+    "roles": [
+      "Religious sister"
+    ],
+    "recognition": "Canonised in 2008; first woman of Indian origin canonised by the Catholic Church.",
+    "summary": "Syro-Malabar Catholic religious sister whose life of illness, prayer and religious commitment is remembered in Kerala and worldwide.",
+    "history": "Community records, letters and canonisation documentation are sources; accounts of miracles are reported as part of the Catholic process, not as independently established historical facts.",
+    "feast": "28 July",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Devasahayam Pillai",
+    "aliases": [],
+    "dates": "1712–1752",
+    "origin": "Nattalam; Kanyakumari region, India",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Lay Christian",
+      "Martyr"
+    ],
+    "recognition": "Canonised in 2022 by the Catholic Church.",
+    "summary": "Indian layman from the former Travancore kingdom who converted to Christianity and was executed in 1752.",
+    "history": "Historical records and canonisation research document his life and death; details should be assessed against regional archival evidence.",
+    "feast": "14 January",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Gonsalo Garcia",
+    "aliases": [],
+    "dates": "1556–1597",
+    "origin": "Bassein (Vasai), India; Japan",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Franciscan",
+      "Martyr"
+    ],
+    "recognition": "Canonised in 1862 with the Twenty-Six Martyrs of Japan.",
+    "summary": "Franciscan missionary of Indian origin executed in Nagasaki with the Twenty-Six Martyrs of Japan.",
+    "history": "Missionary and martyrdom records provide evidence for his life; accounts should distinguish contemporary records from later devotional elaboration.",
+    "feast": "6 February",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Thomas the Apostle",
+    "aliases": [],
+    "dates": "1st century CE; later traditions place mission in India",
+    "origin": "Galilee; traditions associate him with Parthia and India",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Apostle",
+      "Missionary"
+    ],
+    "recognition": "Widely venerated across historic Christian traditions; Indian traditions preserve a particularly strong memory of his mission.",
+    "summary": "One of the Twelve apostles, associated in Christian tradition with missionary activity east of the Roman world and especially with the Saint Thomas Christians of India.",
+    "history": "The New Testament is the earliest evidence; the Acts of Thomas is a later apocryphal text. The history of the Thomas Christians in India requires careful treatment of textual, oral and local traditions.",
+    "feast": "3 July (Western); 6 October (some Eastern calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Mary of Egypt",
+    "aliases": [],
+    "dates": "c. 344–421 (traditional)",
+    "origin": "Egypt; Jordanian desert (traditional)",
+    "traditions": [
+      "Eastern Orthodox",
+      "Roman Catholic"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Ascetic",
+      "Monastic"
+    ],
+    "recognition": "Venerated especially in Eastern Orthodox tradition; also commemorated in Western calendars.",
+    "summary": "Ascetic woman whose life became a major narrative in Eastern Christian spirituality and the tradition of repentance.",
+    "history": "Her biography is a later hagiographic account attributed to Sophronius; it is not contemporary documentation and should be presented as spiritual tradition.",
+    "feast": "1 April; Fifth Sunday of Great Lent (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  }
+]);
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty");
@@ -24,7 +2223,7 @@
       return (!q || hay.includes(q)) && (!tradition.value || r.traditions.includes(tradition.value)) && (!era.value || r.era===era.value) && (!role.value || r.roles.includes(role.value));
     });
     $("saints-count").textContent = records.length;
-    status.textContent = "Showing " + list.length + " of " + records.length + " starter profiles. This is an expanding research catalogue, not a complete global count.";
+    status.textContent = "Showing " + list.length + " of " + records.length + " profiles in this expanding research catalogue. It is not a complete global count.";
     empty.hidden = list.length !== 0;
     results.innerHTML = list.map((r,i) => `
       <article class="saint-card">
