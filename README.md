@@ -2,41 +2,47 @@
 
 **What Is the World Worth Without the Soul?**
 
-LUMENORA is an independent worldwide knowledge and research platform exploring Christian scriptures, ideas, history, traditions, people and places. Officially owned and developed by **RF983 Creative Studios**.
+LUMENORA is an independent worldwide knowledge and research platform exploring Christian scriptures, ideas, history, traditions, people and places. It is officially owned and developed by **RF983 Creative Studios**.
 
-## Website
-Static HTML, CSS and JavaScript. No build step or package installation is required.
+## Website and publishing
 
-## Publish with GitHub Pages
-1. Open repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then Save.
-4. Expected project URL: https://rf983creativestudio.github.io/LUMENORA/
-
-## Current project status
-This is the initial website foundation. Topic pages are introductory directories, not a completed scholarly article library. A full Bible database, advanced search, interactive timeline, accounts and other advanced tools are not yet implemented.
+- Live website: https://rf983creativestudio.github.io/LUMENORA/
+- Repository: https://github.com/rf983creativestudio/LUMENORA
+- Built with static HTML, CSS and JavaScript.
+- GitHub Pages deployment uses branch `main` and repository root; no build step is required.
 
 ## Editorial approach
-See [Editorial Policy](editorial-policy.html). LUMENORA aims to distinguish biblical text, historical evidence, institutional teaching, scholarly interpretation, traditional belief and devotional reflection. It is not a church or denominational authority.
 
-## Ownership
-Officially owned and developed by RF983 Creative Studios.
+See [Editorial Policy](editorial-policy.html). LUMENORA distinguishes biblical texts, historical evidence, official church teaching, scholarly interpretation, traditional belief and devotional reflection. It is not a church, denomination or religious authority. Profiles identify the tradition and scope of recognition rather than implying a universal Christian register.
 
+## Saints directory — current scope
 
-## Saints encyclopedia expansion
+The worldwide [Saints & Holy People directory](saints.html) contains **222 curated profile records** in its authored biography collection and **4,716 imported liturgical calendar-index entries** from 15 source datasets in the [Orthodox Calendar project](https://github.com/nikolareljin/orthodox-calendar). The two categories are not added together as a count of unique saints. Calendar entries may be alternate names, collective commemorations, feast-day records or entries with only a name and limited metadata.
 
-The Saints directory now contains **173 individually curated profiles** (including 46 profiles added in the 30 November 2026 major expansion), including individually sourced profiles for all nine people canonised by the Catholic Church in 2025, all fourteen people canonised in 2024 and all twelve people canonised in 2022. It also includes 2026 beatifications and newly advanced causes, with recognition stages kept distinct. Alongside these profiles is a transformed index of **4,716 distinct normalized source calendar-index names/entries** from 15 MIT-licensed source files in the [Orthodox Calendar project](https://github.com/nikolareljin/orthodox-calendar): 13 tradition-specific calendar files, the OCA Julian base calendar and a supplementary Neobyzantine hagiography index. The source traditions include Armenian Apostolic, Assyrian, Bulgarian, Coptic, Ethiopian, Georgian, Greek Orthodox, Malankara, Oriental Orthodox, Romanian, Russian, Serbian and Syriac. After matching and removing duplicate names between the curated profiles and the calendar index, the current directory contains **4,864 displayed records**: 173 curated profiles plus 4,691 remaining calendar-index entries. This is not a count of unique individuals because some entries are collective commemorations, name variants or index-only records. Records are attributed to their source tradition and linked to upstream data or available hagiography references.
+The calendar compilation currently includes **737 collective commemorations** and **3,594 entries with an external reference URL before name-overlap filtering**. These figures describe the imported source data, not independently verified biographies. A source link is a research starting point, not proof that every linked claim has been independently checked by LUMENORA. The directory visibly distinguishes curated biographies from calendar-only entries and preserves tradition, feast date and available source provenance.
 
-Calendar-index records are not automatically full biographies or claims of universal canonisation. Some entries are collective commemorations. Liturgical dates are not birth or death dates. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for licensing and attribution.
+The directory also includes dedicated [Apostles](apostles.html) and [Saints of India](saints-india.html) collections. The India collection separates Indian-born and Indian-origin people from missionaries and other figures connected with India. Recognition labels such as Servant of God, Venerable, Blessed/beatified and canonised saint are not interchangeable.
 
+## 2026 cause-status discipline
 
-## Saints directory research status
+The directory records recent Holy See decrees without promoting candidates prematurely. For example, a decree recognising heroic virtues makes a person Venerable; recognition of a miracle may authorise a future beatification or canonisation, but the person does not acquire the next title until the relevant act/ceremony occurs. Collective martyr groups remain collective records unless individual biographies are independently sourced. See the official Holy See notices linked in individual profiles and [the Dicastery for the Causes of Saints](https://www.causesanti.va/).
 
-The Saints directory combines 173 curated profile records with 4,716 imported calendar-index entries before overlap filtering. The imported calendar data is a liturgical index, not a complete biography corpus. It contains collective commemorations and entries whose source data supplies only a name, tradition, role, feast date and sometimes an external life/reference URL. The site labels these records transparently and does not generate invented life stories, dates, miracles or canonisation claims. A source-linked record is a research starting point, not an assertion that LUMENORA has independently verified every claim. Full scholarly biographies require individual source review and editorial writing.
+## Research limitations
 
+This is a growing research catalogue, not a definitive census of all saints in every Christian tradition. No single universal list or exact global total exists. Early hagiographies may preserve important community memory while being written centuries after the events they describe. Such evidence is identified as tradition or later hagiography rather than presented as contemporary documentation. Missing dates, disputed identities, miracle claims and uncertain feast days are not invented to fill fields.
 
-## Saints research expansion — consolidated edition
+## Third-party data and licensing
 
-The curated Saints catalogue now contains 205 individually structured profile records. The current editorial expansion adds researched coverage of Coptic and Egyptian desert monasticism, Armenian Christian history, Ethiopian Orthodox monastic traditions, the traditional Ethiopian Nine Saints, and Syriac Christian theology. Newly researched profiles include Pachomius, Macarius the Great, Shenoute, Bishoy, Arsenius, Ammonius, John the Dwarf, Moses the Black, Serapion of Thmuis, Gregory the Illuminator, Mesrop Mashtots, Gregory of Narek, Nerses Shnorhali, Täklä Haymanot, Ewostatewos, Samuel of Waldebba, Jacob of Serugh, and individually labelled figures associated with the Nine Saints tradition.
+The imported calendar data is attributed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). LUMENORA preserves source attribution and the MIT licence notice for the upstream Orthodox Calendar project. External Bible and research sources have their own licences and terms; see the relevant reader pages and notices.
 
-The imported calendar compilation remains 4,716 index records, not 4,716 verified biographies. It includes 737 collective commemorations and 3,594 entries with external references before overlap filtering. For several early Ethiopian saints, the primary surviving Lives were composed centuries after the period they describe; those profiles explicitly distinguish ecclesiastical tradition from contemporary historical evidence. Duplicate curated names are filtered and the catalogue's profile count is based on the individual record set, not calendar index entries.
+## Main features
+
+- Bible reader and English translation comparison.
+- Multilingual Bible library.
+- Bible study centre.
+- Saints and holy people directory with search, filters and progressive loading.
+- Apostles directory.
+- Saints of India collection.
+- Topic directories for Christian knowledge, history, traditions, people, places, festivals, resources and glossary.
+
+Feature availability and source coverage vary by page; readers should consult each page's notes and source attribution.
