@@ -1,53 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
-<title id="title">The Last Supper</title><desc id="desc">Jesus sits at the centre of a long table with the twelve apostles in a candlelit room.</desc>
-<defs>
- <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#24344d"/><stop offset="1" stop-color="#101b2d"/></linearGradient>
- <linearGradient id="robe" x2="0" y2="1"><stop stop-color="#f5ead0"/><stop offset="1" stop-color="#c9b58d"/></linearGradient>
- <linearGradient id="table" x2="0" y2="1"><stop stop-color="#e8d8b8"/><stop offset="1" stop-color="#9b7951"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#fff4c7" stop-opacity=".85"/><stop offset=".55" stop-color="#e9c77b" stop-opacity=".28"/><stop offset="1" stop-color="#e9c77b" stop-opacity="0"/></radialGradient>
- <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">The Last Supper — Leonardo da Vinci</title><desc id="desc">A Wikimedia Commons reproduction of Leonardo da Vinci's historic Last Supper painting, animated with a subtle cinematic camera movement.</desc>
+<defs><linearGradient id="veil" x2="0" y2="1"><stop stop-color="#101b2d" stop-opacity=".02"/><stop offset="1" stop-color="#101b2d" stop-opacity=".24"/></linearGradient><radialGradient id="light"><stop stop-color="#fff2c4" stop-opacity=".24"/><stop offset="1" stop-color="#fff2c4" stop-opacity="0"/></radialGradient></defs>
 <style>
- .halo{animation:halo 4s ease-in-out infinite}.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker .8s ease-in-out infinite alternate}.flame:nth-of-type(2n){animation-delay:-.35s}.glow{animation:glow 5s ease-in-out infinite}
- @keyframes halo{50%{opacity:.62;transform:scale(1.08)}}@keyframes flicker{to{transform:scale(.82,1.18) rotate(3deg)}}@keyframes glow{50%{opacity:.55}}
- @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.image{transform-origin:50% 50%;animation:slowZoom 22s ease-in-out infinite alternate}
+.shimmer{animation:softLight 7s ease-in-out infinite alternate}
+@keyframes slowZoom{from{transform:scale(1)}to{transform:scale(1.065)}}
+@keyframes softLight{from{opacity:.1}to{opacity:.42}}
+@media(prefers-reduced-motion:reduce){.image,.shimmer{animation:none!important}}
 </style>
-<rect width="1200" height="520" fill="url(#bg)"/>
-<path d="M0 0H1200V285H0Z" fill="#19283e"/><path d="M90 0V240M1110 0V240" stroke="#b89a60" stroke-opacity=".32" stroke-width="5"/>
-<path d="M165 0V210Q165 260 215 260H985Q1035 260 1035 210V0" fill="#263b55" stroke="#b89a60" stroke-opacity=".55" stroke-width="5"/>
-<path d="M490 0V145Q490 205 550 205H650Q710 205 710 145V0" fill="#344b65" stroke="#b89a60" stroke-opacity=".6" stroke-width="4"/>
-<circle cx="600" cy="165" r="150" fill="url(#halo)" class="halo"/>
-<g fill="#b89a60" opacity=".5"><path d="M600 18V-10M600 320V290M450 165H420M780 165H750M494 59L473 38M727 292L706 271M706 59L727 38M494 271L473 292" stroke="#d8bd7e" stroke-width="3"/></g>
-<!-- apostles: six on each side -->
-<g stroke="#17263f" stroke-width="4">
- <g><path d="M25 305Q42 230 104 230Q166 230 184 305L175 390H35Z" fill="#8a684d"/><circle cx="105" cy="215" r="42" fill="#c79b73"/><path d="M66 210Q66 163 110 168Q150 174 150 218Q125 191 66 210" fill="#4a3027"/></g>
- <g><path d="M170 300Q190 225 250 225Q310 225 330 300L318 390H182Z" fill="#536b73"/><circle cx="250" cy="210" r="42" fill="#c58f6a"/><path d="M210 205Q210 158 255 165Q293 171 292 215Q265 190 210 205" fill="#4a3027"/></g>
- <g><path d="M315 305Q335 230 395 230Q455 230 470 305L458 390H328Z" fill="#8d4e3d"/><circle cx="392" cy="215" r="42" fill="#d1a27d"/><path d="M352 211Q355 160 399 168Q437 176 434 218Q402 188 352 211" fill="#493028"/></g>
- <g><path d="M430 300Q448 228 505 228Q560 228 575 300L566 390H440Z" fill="#b38b54"/><circle cx="502" cy="214" r="40" fill="#bd8966"/><path d="M462 209Q463 166 505 168Q545 171 544 216Q512 190 462 209" fill="#5a3829"/></g>
- <g><path d="M0 330Q30 250 75 255Q120 260 130 330L120 400H0Z" fill="#5a6474"/><circle cx="65" cy="245" r="36" fill="#c58f6a"/><path d="M32 240Q35 197 69 207Q99 213 99 250Q70 226 32 240" fill="#5a3829"/></g>
- <g><path d="M570 300Q585 230 640 230Q695 230 710 300L700 390H580Z" fill="#526a83"/><circle cx="640" cy="215" r="40" fill="#c99270"/><path d="M600 210Q601 168 643 170Q682 174 680 216Q649 190 600 210" fill="#513329"/></g>
-</g>
-<g stroke="#17263f" stroke-width="4">
- <g><path d="M690 300Q710 228 765 228Q820 228 835 300L825 390H700Z" fill="#8c5746"/><circle cx="762" cy="214" r="40" fill="#d0a17d"/><path d="M722 209Q724 164 766 169Q805 174 803 216Q771 190 722 209" fill="#493028"/></g>
- <g><path d="M820 305Q840 230 900 230Q960 230 975 305L965 390H830Z" fill="#6c745e"/><circle cx="900" cy="215" r="42" fill="#bd8a68"/><path d="M860 211Q860 165 904 168Q943 173 942 217Q910 190 860 211" fill="#4d3329"/></g>
- <g><path d="M970 300Q990 225 1050 225Q1110 225 1128 300L1118 390H980Z" fill="#8c6b9a"/><circle cx="1050" cy="210" r="42" fill="#d0a17d"/><path d="M1010 205Q1012 160 1055 165Q1094 170 1092 214Q1060 188 1010 205" fill="#513329"/></g>
- <g><path d="M1080 330Q1100 250 1145 255Q1190 260 1200 330V400H1090Z" fill="#8b5c3d"/><circle cx="1145" cy="245" r="36" fill="#c68f6a"/><path d="M1112 240Q1114 198 1148 207Q1178 213 1179 250Q1150 226 1112 240" fill="#513329"/></g>
-</g>
-<!-- Jesus at centre -->
-<g>
- <path d="M520 305Q535 180 600 180Q665 180 680 305L700 400H500Z" fill="#7b3340" stroke="#17263f" stroke-width="5"/>
- <path d="M555 285Q565 170 600 170Q635 170 645 285L670 400H530Z" fill="url(#robe)" stroke="#17263f" stroke-width="4"/>
- <circle cx="600" cy="155" r="47" fill="#c98f6c" stroke="#17263f" stroke-width="4"/>
- <path d="M555 150Q555 92 605 100Q650 106 649 158Q622 128 555 150" fill="#4a3027"/>
- <path d="M568 183Q600 203 632 183" fill="none" stroke="#6d4637" stroke-width="4"/>
- <path d="M568 238L535 285M632 238L665 285" stroke="#c98f6c" stroke-width="17" stroke-linecap="round"/>
- <circle cx="600" cy="155" r="76" fill="none" stroke="#e9c77b" stroke-width="4" opacity=".7" class="glow"/>
-</g>
-<!-- table -->
-<path d="M0 365Q600 335 1200 365V455H0Z" fill="url(#table)" stroke="#5e442e" stroke-width="7"/>
-<path d="M0 454H1200V520H0Z" fill="#4a3027"/><path d="M60 455V520M1140 455V520" stroke="#b89a60" stroke-width="12"/>
-<g fill="#fff0d2" stroke="#8b6a43" stroke-width="3"><ellipse cx="600" cy="374" rx="68" ry="18"/><path d="M560 366Q600 342 640 366Q625 395 575 395Z"/><path d="M590 352H610L620 392H580Z" fill="#c99e56"/><ellipse cx="600" cy="350" rx="14" ry="5" fill="#f8e4b8"/></g>
-<g fill="#e9c77b"><path d="M250 355H275L268 385H257Z"/><path d="M930 355H955L948 385H937Z"/></g>
-<g fill="#fff0b0" class="flame"><path d="M263 354Q247 333 264 319Q280 336 263 354Z"/><path d="M943 354Q927 333 944 319Q960 336 943 354Z"/></g>
-<g fill="#b89a60" opacity=".8"><ellipse cx="380" cy="370" rx="25" ry="8"/><ellipse cx="820" cy="370" rx="25" ry="8"/><path d="M365 370Q380 335 395 370Z" fill="#e7d3ae"/><path d="M805 370Q820 335 835 370Z" fill="#e7d3ae"/></g>
+<rect width="100%" height="100%" fill="#17263f"/>
+<svg x="0" y="0" width="100%" height="100%" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image class="image" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" href="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg?width=1800" xlink:href="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg?width=1800"/></svg>
+<rect width="100%" height="100%" fill="url(#veil)"/><ellipse class="shimmer" cx="50%" cy="12%" rx="38%" ry="35%" fill="url(#light)"/>
 </svg>
