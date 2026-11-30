@@ -17,7 +17,7 @@ See [Editorial Policy](editorial-policy.html). LUMENORA distinguishes biblical t
 
 ## Saints directory — current scope
 
-The worldwide [Saints & Holy People directory](saints.html) contains **222 curated profile records** in its authored biography collection and **4,716 imported liturgical calendar-index entries** from 15 source datasets in the [Orthodox Calendar project](https://github.com/nikolareljin/orthodox-calendar). The two categories are not added together as a count of unique saints. Calendar entries may be alternate names, collective commemorations, feast-day records or entries with only a name and limited metadata.
+The worldwide [Saints & Holy People directory](saints.html) contains **221 curated profile records** in its authored biography collection and **4,716 imported liturgical calendar-index entries** from 15 source datasets in the [Orthodox Calendar project](https://github.com/nikolareljin/orthodox-calendar). The two categories are not added together as a count of unique saints. Calendar entries may be alternate names, collective commemorations, feast-day records or entries with only a name and limited metadata.
 
 The calendar compilation currently includes **737 collective commemorations** and **3,594 entries with an external reference URL before name-overlap filtering**. These figures describe the imported source data, not independently verified biographies. A source link is a research starting point, not proof that every linked claim has been independently checked by LUMENORA. The directory visibly distinguishes curated biographies from calendar-only entries and preserves tradition, feast date and available source provenance.
 
