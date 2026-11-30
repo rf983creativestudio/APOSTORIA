@@ -8,9 +8,9 @@ LUMENORA includes a transformed index of names and liturgical commemorations fro
 - Upstream data folder: https://github.com/nikolareljin/orthodox-calendar/tree/main/backend/app/data/traditions
 - Upstream license: MIT
 - Upstream copyright notice: Copyright (c) 2024 Orthodox Calendar Contributors
-- Imported source files: Assyrian, Armenian, Bulgarian, Coptic, Ethiopian, Georgian, Malankara, Oriental, Romanian, Russian, Serbian and Syriac calendar datasets.
+- Imported source files: Assyrian, Armenian, Bulgarian, Coptic, Ethiopian, Georgian, Greek, Malankara, Oriental, Romanian, Russian, Serbian and Syriac calendar datasets.
 
-The imported index is a transformed compilation of names, calendar dates, tradition labels, entry types and available outbound reference links. LUMENORA does not reproduce the upstream biography notes. Calendar entries may include collective commemorations and are not all individual persons. Liturgical commemorations are not birth/death dates. The dataset is not a universal Christian canon of saints.
+The imported index is a transformed compilation of names, calendar dates, tradition labels, entry types, source-attributed recognition metadata and available outbound reference links. The Greek calendar dataset contributes an additional 1,420 name records after filtering clear feast/event entries and exact-name deduplication against the existing index. LUMENORA does not reproduce the upstream biography notes. Calendar entries may include collective commemorations and are not all individual persons. Liturgical commemorations are not birth/death dates. The dataset is not a universal Christian canon of saints.
 
 ### MIT License notice
 
