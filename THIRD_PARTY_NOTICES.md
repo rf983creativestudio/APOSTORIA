@@ -47,3 +47,13 @@ Fourteen individual profiles cover the eight Franciscan friars and three Maronit
 - https://www.causesanti.va/it/santi-e-beati/marie-leonie-paradis.html
 - https://www.causesanti.va/it/santi-e-beati/elena-guerra.html
 - https://www.causesanti.va/it/notizie/notizie-2024/14-nuovi-santi.html
+
+
+## Individually researched 2022 canonisations
+
+Twelve individual profiles cover all people canonised by Pope Francis in 2022: the ten canonised on 15 May and the two canonised on 9 October. Profiles use the official Holy See Dicastery canonisation records and the Vatican Press Office notices; dates and feast days are included where verified in those records.
+
+- https://www.causesanti.va/it/celebrazioni/canonizzazioni/2022/05/15.html
+- https://www.causesanti.va/it/celebrazioni/canonizzazioni/2022/10/09.html
+- https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/05/15/220515a.html
+- https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/10/09/221009a.html
