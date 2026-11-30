@@ -3060,6 +3060,7 @@
     ]
   }
 ]);
+  records.push(...(window.LUMENORA_CALENDAR_SAINTS || []));
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty");
