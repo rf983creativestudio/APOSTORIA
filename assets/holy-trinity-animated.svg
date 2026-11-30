@@ -1,20 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
-<title id="title">The Holy Trinity</title><desc id="desc">A symbolic Christian artwork shows the Father, the Son and the Holy Spirit together in radiant light.</desc>
-<defs><radialGradient id="sky"><stop stop-color="#f8e6b4"/><stop offset=".45" stop-color="#9c9bc0"/><stop offset="1" stop-color="#172944"/></radialGradient><linearGradient id="gold" y2="1"><stop stop-color="#fff1b8"/><stop offset="1" stop-color="#b58b43"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+<title id="title">The Trinity — Andrei Rublev</title><desc id="desc">Andrei Rublev's historic Trinity icon, shown as a traditional symbolic depiction of the hospitality of Abraham, animated with subtle light.</desc>
+<defs><linearGradient id="veil" x2="0" y2="1"><stop stop-color="#101b2d" stop-opacity=".02"/><stop offset="1" stop-color="#101b2d" stop-opacity=".24"/></linearGradient><radialGradient id="light"><stop stop-color="#fff2c4" stop-opacity=".24"/><stop offset="1" stop-color="#fff2c4" stop-opacity="0"/></radialGradient></defs>
 <style>
- .halo{animation:halo 4s ease-in-out infinite}.wings{animation:wings 3s ease-in-out infinite}.rays{animation:rays 8s linear infinite;transform-origin:350px 290px}.spark{animation:spark 2.8s ease-in-out infinite alternate}
- @keyframes halo{50%{opacity:.55;transform:scale(1.08)}}@keyframes wings{50%{transform:translateY(-7px) scale(1.04)}}@keyframes rays{to{transform:rotate(360deg)}}@keyframes spark{to{opacity:.25}}
- @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.image{transform-origin:50% 50%;animation:slowZoom 22s ease-in-out infinite alternate}
+.shimmer{animation:softLight 7s ease-in-out infinite alternate}
+@keyframes slowZoom{from{transform:scale(1)}to{transform:scale(1.065)}}
+@keyframes softLight{from{opacity:.1}to{opacity:.42}}
+@media(prefers-reduced-motion:reduce){.image,.shimmer{animation:none!important}}
 </style>
-<rect width="700" height="700" fill="url(#sky)"/><circle cx="350" cy="320" r="290" fill="none" stroke="#f8df9e" stroke-opacity=".5" stroke-width="2"/>
-<g class="rays" stroke="#ffe6a4" stroke-width="3" opacity=".35"><path d="M350 0V700M0 350H700M102 102L598 598M598 102L102 598M350 20L350 680M20 350L680 350"/></g>
-<!-- Father, shown in traditional symbolic iconography -->
-<circle cx="350" cy="180" r="112" fill="#fff0bd" opacity=".25" class="halo"/><circle cx="350" cy="150" r="62" fill="none" stroke="url(#gold)" stroke-width="5" class="halo"/>
-<path d="M255 300Q260 205 350 205Q440 205 445 300L475 390H225Z" fill="#e8e0d0" stroke="#182b45" stroke-width="5"/><circle cx="350" cy="145" r="48" fill="#d5a47e" stroke="#182b45" stroke-width="4"/><path d="M303 140Q304 85 352 93Q400 100 398 153Q370 117 303 140" fill="#ece8df" stroke="#182b45" stroke-width="4"/><path d="M322 180Q350 198 378 180" fill="none" stroke="#8b6048" stroke-width="4"/><path d="M300 230Q350 260 400 230" fill="none" stroke="#b89a60" stroke-width="7"/>
-<!-- Son -->
-<circle cx="350" cy="520" r="112" fill="#fff0bd" opacity=".24" class="halo"/><circle cx="350" cy="485" r="68" fill="none" stroke="url(#gold)" stroke-width="5"/>
-<path d="M230 620Q245 500 350 500Q455 500 470 620V700H230Z" fill="#a73e42" stroke="#182b45" stroke-width="5"/><path d="M290 525L350 700L410 525" fill="#f4ead4"/><circle cx="350" cy="465" r="48" fill="#c99270" stroke="#182b45" stroke-width="4"/><path d="M303 460Q303 407 352 414Q398 421 398 470Q368 438 303 460" fill="#4a3027"/><path d="M322 496Q350 510 378 496" fill="none" stroke="#80553e" stroke-width="4"/>
-<!-- Holy Spirit dove between Father and Son -->
-<g class="wings" transform="translate(350 340)"><circle r="90" fill="#fff7d5" opacity=".22" class="halo"/><path d="M0 8Q-42 -28 -98 -64Q-80 2 -28 28Q-72 45 -104 30Q-62 90 -10 52L0 42Q10 52 62 90Q72 45 28 28Q80 2 98 -64Q42 -28 0 8Z" fill="#fffdf3" stroke="#b89a60" stroke-width="4"/><ellipse cy="20" rx="21" ry="48" fill="#fffdf8"/><circle cx="8" cy="3" r="4" fill="#b58b43"/><path d="M20 10L38 18L20 25" fill="#d2a14d"/></g>
-<g fill="#fff2c3" class="spark"><circle cx="90" cy="240" r="5"/><circle cx="610" cy="220" r="4"/><circle cx="110" cy="510" r="4"/><circle cx="590" cy="520" r="6"/><circle cx="520" cy="80" r="4"/></g>
+<rect width="100%" height="100%" fill="#17263f"/>
+<svg x="0" y="0" width="100%" height="100%" viewBox="0 0 700 700" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image class="image" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" href="https://commons.wikimedia.org/wiki/Special:FilePath/Andrej_Rubl%C3%ABv_-_Holy_Trinity_-_WGA20456.jpg?width=900" xlink:href="https://commons.wikimedia.org/wiki/Special:FilePath/Andrej_Rubl%C3%ABv_-_Holy_Trinity_-_WGA20456.jpg?width=900"/></svg>
+<rect width="100%" height="100%" fill="url(#veil)"/><ellipse class="shimmer" cx="50%" cy="12%" rx="38%" ry="35%" fill="url(#light)"/>
 </svg>
