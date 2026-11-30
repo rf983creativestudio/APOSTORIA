@@ -3067,7 +3067,7 @@
     summary: "A name recorded in the liturgical calendar. The source classifies this entry as " + roles.join(", ") + (isCollective ? ". This may be a collective commemoration rather than one individual." : "."),
     history: "Commemoration: " + feasts.join("; ") + ". This is a calendar-index record, not a full scholarly biography. Dates shown are liturgical commemorations, not birth or death dates.",
     feast: feasts.join("; "),
-    sources: [...urls.map(url => ["Linked life / reference", url]), ...sourceKeys.map(key => [key === "oca_julian" ? "Orthodox Church in America (OCA) base calendar" : key + " calendar dataset", key === "oca_julian" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/oca_julian.json" : "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/traditions/" + key + "_saints.json"])]
+    sources: [...urls.map(url => ["Linked life / reference", url]), ...sourceKeys.map(key => [key === "oca_julian" ? "Orthodox Church in America (OCA) base calendar" : key === "neobyzantine_hagiographies" ? "Neobyzantine hagiography index (metadata only)" : key + " calendar dataset", key === "oca_julian" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/oca_julian.json" : key === "neobyzantine_hagiographies" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/neobyzantine_hagiographies.json" : "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/traditions/" + key + "_saints.json"])]
   })));
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
