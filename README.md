@@ -46,3 +46,8 @@ The imported calendar data is attributed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY
 - Topic directories for Christian knowledge, history, traditions, people, places, festivals, resources and glossary.
 
 Feature availability and source coverage vary by page; readers should consult each page's notes and source attribution.
+
+
+## Christian History & Knowledge Atlas
+
+The [Knowledge Atlas](atlas.html) is a connected research workspace containing a searchable historical timeline, interactive map of historically significant locations, early Christian and later historical documents catalogue, church-tradition comparison directory, Christian art and symbolism guide, and an interactive curated knowledge graph. The map uses Leaflet and OpenStreetMap tiles and requires an internet connection for map tiles; the location directory remains available as a fallback. External document links point to third-party editions whose translations and rights statements remain with their respective hosts. Timeline dates may be approximate, and the atlas distinguishes historical evidence from later tradition and theological interpretation.
