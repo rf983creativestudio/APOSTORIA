@@ -3091,7 +3091,7 @@
     sources: [...urls.map(url => ["Open linked life / reference", url]), ...sourceKeys.map(key => [key === "oca_julian" ? "Orthodox Church in America (OCA) base calendar" : key === "neobyzantine_hagiographies" ? "Neobyzantine hagiography index (metadata only)" : key + " calendar dataset", key === "oca_julian" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/oca_julian.json" : key === "neobyzantine_hagiographies" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/neobyzantine_hagiographies.json" : "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/traditions/" + key + "_saints.json"])]
   })));
   const $ = id => document.getElementById(id);
-  const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
+  const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role"), recordStatus = $("saints-status");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty"), loadMore = $("saints-load-more");
   const pageSize = 60;
   let shown = pageSize;
@@ -3100,7 +3100,7 @@
     const q = search.value.trim().toLowerCase();
     const list = records.filter(r => {
       const hay = [r.name,...r.aliases,r.summary,r.origin,...r.roles].join(" ").toLowerCase();
-      return (!q || hay.includes(q)) && (!tradition.value || r.traditions.includes(tradition.value)) && (!era.value || r.era===era.value) && (!role.value || r.roles.includes(role.value));
+      return (!q || hay.includes(q)) && (!tradition.value || r.traditions.includes(tradition.value)) && (!era.value || r.era===era.value) && (!role.value || r.roles.includes(role.value)) && (!recordStatus.value || (recordStatus.value === "index" ? !!r.biographyStatus : !r.biographyStatus));
     });
     $("saints-count").textContent = records.length;
     const visible = list.slice(0, shown);
@@ -3110,7 +3110,7 @@
     loadMore.textContent = "Load next " + Math.min(pageSize, list.length - visible.length) + " entries";
     results.innerHTML = visible.map((r,i) => `
       <article class="saint-card">
-        <div class="saint-card-top"><span>${esc(r.era)}</span><span>PROFILE ${String(i+1).padStart(2,"0")}</span></div>
+        <div class="saint-card-top"><span>${esc(r.era)}</span><span>${r.biographyStatus ? "CALENDAR INDEX · NOT A BIOGRAPHY" : "CURATED BIOGRAPHY"}</span></div>
         <h3>${esc(r.name)}</h3><p class="saint-dates">${esc(r.dates)} · ${esc(r.origin)}</p>
         <p>${esc(r.summary)}</p>
         <div class="saint-tags">${r.traditions.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
@@ -3120,7 +3120,7 @@
         </details>
       </article>`).join("");
   }
-  [search,tradition,era,role].forEach(el=>el.addEventListener("input",()=>{shown=pageSize;render();}));
+  [search,tradition,era,role,recordStatus].forEach(el=>el.addEventListener("input",()=>{shown=pageSize;render();}));
   loadMore.addEventListener("click",()=>{shown+=pageSize;render();});
   render();
 })();
