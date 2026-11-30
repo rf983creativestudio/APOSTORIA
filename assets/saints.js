@@ -3060,7 +3060,15 @@
     ]
   }
 ]);
-  records.push(...(window.LUMENORA_CALENDAR_SAINTS || []));
+  records.push(...(window.LUMENORA_CALENDAR_SAINTS || []).map(([name, traditions, roles, feasts, urls, sourceKeys]) => ({
+    name, aliases: [], dates: "Historical dates are not supplied in this calendar index.",
+    origin: "Not specified in the calendar source.", traditions, era: "Calendar index", roles,
+    recognition: "Listed in a tradition-specific liturgical calendar dataset. This is not a claim of universal recognition or a separate formal canonisation decree.",
+    summary: "A name recorded in the liturgical calendar. The source classifies this entry as " + roles.join(", ") + ".",
+    history: "Commemoration: " + feasts.join("; ") + ". This is a calendar-index record, not a full scholarly biography. Dates shown are liturgical commemorations, not birth or death dates.",
+    feast: feasts.join("; "),
+    sources: [...urls.map(url => ["Linked life / reference", url]), ...sourceKeys.map(key => [key + " calendar dataset", "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/traditions/" + key + "_saints.json"])]
+  })));
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty");
