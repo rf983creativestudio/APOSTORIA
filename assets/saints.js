@@ -2212,6 +2212,789 @@
     ]
   }
 ]);
+  records.push(...[
+  {
+    "name": "Stephen the Protomartyr",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Jerusalem",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Deacon",
+      "Martyr",
+      "Biblical figure"
+    ],
+    "recognition": "Venerated across historic Christian traditions as the first martyr.",
+    "summary": "The first person described in Acts as killed for bearing witness to Jesus; his speech and death are narrated in Acts 6–7.",
+    "history": "Acts is the principal canonical source; later traditions about his relics and cult developed over subsequent centuries.",
+    "feast": "26 December (Western); 27 December (some Eastern calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Clement of Rome",
+    "aliases": [],
+    "dates": "late 1st century CE",
+    "origin": "Rome",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Church Father"
+    ],
+    "recognition": "Venerated as a saint in Catholic and Orthodox traditions.",
+    "summary": "Early Christian leader traditionally identified as bishop of Rome and associated with First Clement, a letter to the Corinthian church.",
+    "history": "First Clement is a key early Christian text; the identification and chronology of Clement's office are discussed by historians.",
+    "feast": "23 November (Western); 25 November (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Gregory of Nazianzus",
+    "aliases": [],
+    "dates": "c. 329–390",
+    "origin": "Cappadocia; Constantinople",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Venerated as a saint; called the Theologian in Eastern Christianity and Doctor of the Church in Catholicism.",
+    "summary": "Bishop and theologian, one of the Cappadocian Fathers, influential for Trinitarian theology.",
+    "history": "His theological orations, poems and letters are major primary sources for fourth-century theology.",
+    "feast": "2 January (Western); 25 January (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Basil of Caesarea",
+    "aliases": [],
+    "dates": "c. 330–379",
+    "origin": "Caesarea, Cappadocia",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Monastic"
+    ],
+    "recognition": "Venerated across historic Christian traditions; known as Basil the Great.",
+    "summary": "Bishop, theologian and monastic organiser whose writings shaped Eastern Christian theology and communal monastic life.",
+    "history": "His letters, treatises and monastic rules are central sources for fourth-century Christianity.",
+    "feast": "2 January (Western); 1 January (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "John Chrysostom",
+    "aliases": [],
+    "dates": "c. 349–407",
+    "origin": "Antioch; Constantinople",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Preacher",
+      "Church Father"
+    ],
+    "recognition": "Venerated across historic Christian traditions; known as Chrysostom, meaning golden-mouthed.",
+    "summary": "Archbishop of Constantinople and renowned preacher whose biblical homilies survive in large numbers.",
+    "history": "His homilies and treatises are primary sources; accounts of his conflict and exile must be read in their political context.",
+    "feast": "13 September (Western); 13 November (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Macrina the Younger",
+    "aliases": [],
+    "dates": "c. 327–379",
+    "origin": "Cappadocia",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Monastic",
+      "Theologian"
+    ],
+    "recognition": "Venerated in Eastern Christianity and Catholic tradition.",
+    "summary": "Ascetic woman and teacher, sister of Basil the Great and Gregory of Nyssa, remembered for shaping her family's theological and monastic life.",
+    "history": "Gregory of Nyssa's Life of Macrina and On the Soul and Resurrection are key sources, written by her brother.",
+    "feast": "19 July (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Gregory of Nyssa",
+    "aliases": [],
+    "dates": "c. 335–395",
+    "origin": "Nyssa, Cappadocia",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Venerated as a saint in Eastern and Western traditions.",
+    "summary": "Bishop and theologian whose writings on the Trinity, spiritual life and human nature became influential.",
+    "history": "His surviving theological treatises, homilies and Life of Macrina are major primary sources.",
+    "feast": "10 January (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Cyril of Jerusalem",
+    "aliases": [],
+    "dates": "c. 313–386",
+    "origin": "Jerusalem",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Venerated as a saint and Doctor of the Church in Catholic tradition.",
+    "summary": "Bishop of Jerusalem remembered for catechetical lectures that explain Christian teaching and initiation in the fourth century.",
+    "history": "The Catechetical Lectures are important primary sources for baptismal preparation and Jerusalem liturgy.",
+    "feast": "18 March",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Cyril of Alexandria",
+    "aliases": [],
+    "dates": "c. 376–444",
+    "origin": "Alexandria, Egypt",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Theologian",
+      "Church Father"
+    ],
+    "recognition": "Venerated across several historic Christian traditions; his legacy is interpreted within differing Christological histories.",
+    "summary": "Patriarch of Alexandria and major participant in the theological controversies surrounding the Council of Ephesus in 431.",
+    "history": "His biblical commentaries, letters and conciliar documents are primary sources; his polemical language reflects the conflicts of his era.",
+    "feast": "27 June (Western); 9 June (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "John of Damascus",
+    "aliases": [],
+    "dates": "c. 675–749",
+    "origin": "Damascus; Mar Saba, Palestine",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Medieval",
+    "roles": [
+      "Monk",
+      "Theologian",
+      "Hymnographer"
+    ],
+    "recognition": "Venerated as a saint in Eastern and Western Christianity; Doctor of the Church in Catholicism.",
+    "summary": "Monk and theologian known for systematic exposition of Christian doctrine and defence of the use of icons.",
+    "history": "His writings, including Exposition of the Orthodox Faith and treatises on icons, are primary theological sources.",
+    "feast": "4 December",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Maximus the Confessor",
+    "aliases": [],
+    "dates": "c. 580–662",
+    "origin": "Constantinople; North Africa; Caucasus",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Monk",
+      "Theologian",
+      "Confessor"
+    ],
+    "recognition": "Venerated in Eastern and Western traditions; remembered for suffering exile and mutilation rather than execution.",
+    "summary": "Monk and theologian whose writings on Christology, spiritual transformation and the human will shaped Byzantine theology.",
+    "history": "His theological works, letters and trial records illuminate seventh-century Christological disputes.",
+    "feast": "21 January",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Isaac of Nineveh",
+    "aliases": [],
+    "dates": "7th century",
+    "origin": "Beth Qatraye; Nineveh region",
+    "traditions": [
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Late Antiquity",
+    "roles": [
+      "Bishop",
+      "Monk",
+      "Mystic"
+    ],
+    "recognition": "Venerated especially in Syriac and Eastern Christian traditions; commemorations vary.",
+    "summary": "Syriac Christian ascetic writer whose discourses on prayer, mercy and spiritual life became influential across Eastern Christianity.",
+    "history": "His surviving ascetical discourses are primary texts; manuscript traditions and translations differ.",
+    "feast": "28 January (some Eastern calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Mark the Evangelist",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Traditions associate him with Jerusalem and Alexandria",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Evangelist",
+      "Biblical figure",
+      "Missionary"
+    ],
+    "recognition": "Venerated across historic Christian traditions; details of authorship and later mission are discussed by scholars.",
+    "summary": "The figure traditionally associated with the Gospel according to Mark and with the early Christian community in Alexandria.",
+    "history": "The Gospel itself is anonymous internally; the attribution to Mark is an early church tradition. Acts and later sources offer distinct accounts.",
+    "feast": "25 April",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Luke the Evangelist",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Traditions associate him with Antioch and the eastern Mediterranean",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Evangelist",
+      "Biblical figure"
+    ],
+    "recognition": "Venerated across historic Christian traditions.",
+    "summary": "Traditionally identified as the author of Luke–Acts and remembered as a companion of Paul.",
+    "history": "Luke–Acts is internally anonymous; the traditional attribution to Luke is early but is assessed critically in modern scholarship.",
+    "feast": "18 October",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Martha of Bethany",
+    "aliases": [],
+    "dates": "1st century CE (Gospel setting)",
+    "origin": "Bethany, Judea (Gospel setting)",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Biblical figure",
+      "Disciple"
+    ],
+    "recognition": "Venerated as a saint in Catholic and Orthodox traditions.",
+    "summary": "A figure in the Gospels remembered for hospitality and her confession of faith in Jesus in John 11.",
+    "history": "The canonical Gospels are the principal sources; later accounts identifying her with other women or assigning her missionary journeys are traditions.",
+    "feast": "29 July (Western)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Mary of Bethany",
+    "aliases": [],
+    "dates": "1st century CE (Gospel setting)",
+    "origin": "Bethany, Judea (Gospel setting)",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Biblical figure",
+      "Disciple"
+    ],
+    "recognition": "Venerated in historic Christian traditions; feast and identity traditions vary.",
+    "summary": "A figure in the Gospels associated with listening to Jesus and anointing him in a narrative whose interpretation varies across texts.",
+    "history": "The Gospels provide the earliest evidence; identifying her with Mary Magdalene or the unnamed anointing woman is disputed.",
+    "feast": "29 July (Western, with Martha and Lazarus)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Lazarus of Bethany",
+    "aliases": [],
+    "dates": "1st century CE (Gospel setting)",
+    "origin": "Bethany, Judea (Gospel setting)",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Biblical figure"
+    ],
+    "recognition": "Venerated in Catholic and Orthodox traditions; later traditions differ about his life after the Gospel narrative.",
+    "summary": "Brother of Martha and Mary in John's Gospel, whose raising from the dead is narrated in John 11.",
+    "history": "The account is found in the Gospel according to John; later traditions about his episcopacy and travels are not independently established.",
+    "feast": "17 December (some Western calendars); Saturday of Lazarus (Orthodox)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Phoebe of Cenchreae",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Cenchreae, near Corinth",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Biblical figure",
+      "Deacon",
+      "Church minister"
+    ],
+    "recognition": "Commemorated as a saint in some Eastern calendars; church traditions interpret her ministry differently.",
+    "summary": "A Christian woman commended by Paul in Romans 16:1–2, described with the Greek term diakonos and as a benefactor or patron.",
+    "history": "Romans 16 is the primary evidence; the precise implications of the title and her ministry are discussed by scholars.",
+    "feast": "3 September (some Orthodox calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Priscilla",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Rome; Corinth; Ephesus",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Biblical figure",
+      "Teacher",
+      "Missionary"
+    ],
+    "recognition": "Remembered among early Christian saints in some calendars; commemoration varies.",
+    "summary": "Early Christian co-worker of Aquila, named in Acts and Paul's letters, associated with instructing Apollos.",
+    "history": "Acts 18 and Paul's letters are the primary sources; later traditions about her death or status are uncertain.",
+    "feast": "8 July (some Western calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Lydia of Thyatira",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Thyatira; Philippi",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Biblical figure",
+      "Lay Christian"
+    ],
+    "recognition": "Venerated in several Christian traditions; commemorations vary.",
+    "summary": "A merchant described in Acts 16 as an early convert in Philippi who hosted Paul and his companions.",
+    "history": "Acts 16 is the principal source; further biographical details are not securely known.",
+    "feast": "20 May (some Western calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "John the Baptist",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Judea and the Jordan region",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Prophet",
+      "Martyr",
+      "Biblical figure"
+    ],
+    "recognition": "Venerated across historic Christian traditions as a major prophet and martyr.",
+    "summary": "Prophetic figure in the Gospels who baptised Jesus and was executed under Herod Antipas.",
+    "history": "The Gospels and Josephus provide distinct ancient accounts; their chronology and portrayal are compared by historians.",
+    "feast": "24 June (birth); 29 August (beheading)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "James the Just",
+    "aliases": [],
+    "dates": "1st century CE",
+    "origin": "Jerusalem",
+    "traditions": [
+      "Roman Catholic",
+      "Eastern Orthodox",
+      "Oriental Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Biblical figure",
+      "Martyr"
+    ],
+    "recognition": "Venerated across historic Christian traditions; feast and identification traditions vary.",
+    "summary": "A leading figure in the Jerusalem church, described by Paul and Acts; often identified as the brother of the Lord.",
+    "history": "Paul's letters, Acts and Josephus are important sources; the meaning of kinship terms and later traditions are debated.",
+    "feast": "3 May (Western); 23 October (some Eastern calendars)",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Lazarus of Cyprus",
+    "aliases": [],
+    "dates": "traditional 1st century CE",
+    "origin": "Bethany; Kition, Cyprus (tradition)",
+    "traditions": [
+      "Eastern Orthodox"
+    ],
+    "era": "Early Christianity",
+    "roles": [
+      "Bishop",
+      "Biblical figure"
+    ],
+    "recognition": "Venerated in Eastern Orthodoxy; the historical basis for the later episcopal account is uncertain.",
+    "summary": "A later Eastern Christian tradition identifies Lazarus of Bethany as bishop of Kition after the resurrection narrative.",
+    "history": "This is a church tradition preserved in later sources, not independently verified biography.",
+    "feast": "17 October",
+    "sources": [
+      [
+        "Orthodox Church in America — Feasts & Saints",
+        "https://www.oca.org/saints/lives"
+      ],
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  }
+]);
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty");
