@@ -3071,7 +3071,7 @@
       return (!q || hay.includes(q)) && (!tradition.value || r.traditions.includes(tradition.value)) && (!era.value || r.era===era.value) && (!role.value || r.roles.includes(role.value));
     });
     $("saints-count").textContent = records.length;
-    status.textContent = "Showing " + list.length + " of " + records.length + " profiles in this expanding research catalogue. It is not a complete global count.";
+    status.textContent = "Showing " + list.length + " of " + records.length + " directory entries in this expanding research catalogue. It is not a complete global count.";
     empty.hidden = list.length !== 0;
     results.innerHTML = list.map((r,i) => `
       <article class="saint-card">
