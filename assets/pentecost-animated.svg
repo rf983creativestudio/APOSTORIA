@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Pentecost: the coming of the Holy Spirit</title><desc id="desc">The Holy Spirit descends as a dove and flames rest above the gathered disciples.</desc>
+<defs><linearGradient id="pbg" y2="1"><stop stop-color="#182b45"/><stop offset="1" stop-color="#080f1d"/></linearGradient><radialGradient id="light"><stop stop-color="#fff6ce" stop-opacity=".9"/><stop offset="1" stop-color="#f4a928" stop-opacity="0"/></radialGradient><linearGradient id="robe" x2="0" y2="1"><stop stop-color="#d8c6a1"/><stop offset="1" stop-color="#6f5541"/></linearGradient></defs>
+<style>
+ .ray{transform-origin:450px 155px;animation:rays 7s ease-in-out infinite}.dove{animation:float 4s ease-in-out infinite}.fire{transform-box:fill-box;transform-origin:50% 100%;animation:fire .65s ease-in-out infinite alternate}.fire:nth-child(2n){animation-delay:-.3s}.aura{animation:aura 3s ease-in-out infinite}
+ @keyframes rays{50%{transform:rotate(5deg) scale(1.04);opacity:.7}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes fire{to{transform:scale(.78,1.2) rotate(4deg)}}@keyframes aura{50%{opacity:.45;transform:scale(1.08)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="900" height="560" fill="url(#pbg)"/><path d="M60 0V330Q60 390 120 390H780Q840 390 840 330V0" fill="#223b58" stroke="#b89a60" stroke-width="5"/><path d="M345 0V130Q345 190 405 190H495Q555 190 555 130V0" fill="#344c66" stroke="#b89a60" stroke-width="4"/>
+<circle cx="450" cy="160" r="230" fill="url(#light)" class="aura"/>
+<g class="ray" stroke="#ffd77b" stroke-width="4" opacity=".65"><path d="M450 140L450 0M450 150L170 0M450 150L730 0M450 150L20 110M450 150L880 110M450 150L250 520M450 150L650 520"/></g>
+<!-- dove -->
+<g class="dove" transform="translate(450 120)"><path d="M0 15Q-34 -4 -72 -40Q-58 16 -25 37Q-50 48 -82 34Q-54 82 -12 58L0 50Q12 58 54 82Q50 45 25 37Q58 16 72 -40Q34 -4 0 15Z" fill="#fff9e9" stroke="#d5bd82" stroke-width="4"/><ellipse cx="0" cy="28" rx="19" ry="38" fill="#fffdf5"/><circle cx="7" cy="12" r="3" fill="#b68a3e"/><path d="M19 20L34 26L19 30" fill="#d8a64f"/></g>
+<!-- disciples gathered in a semicircle -->
+<g stroke="#101a2a" stroke-width="4">
+ <g fill="#8b6047"><path d="M40 410Q55 320 115 320Q175 320 190 410V520H40Z"/><circle cx="115" cy="305" r="39" fill="#c78e68"/><path d="M77 300Q77 255 120 265Q155 272 154 310Q120 285 77 300" fill="#4a3027"/></g>
+ <g fill="#526d7d"><path d="M165 430Q180 335 240 335Q300 335 315 430V520H165Z"/><circle cx="240" cy="320" r="39" fill="#c28c69"/><path d="M202 315Q203 270 245 278Q280 285 279 323Q246 296 202 315" fill="#4c3028"/></g>
+ <g fill="#a66b4b"><path d="M295 440Q310 345 370 345Q430 345 445 440V520H295Z"/><circle cx="370" cy="330" r="39" fill="#c99270"/><path d="M332 325Q333 280 375 288Q410 295 409 333Q376 306 332 325" fill="#493028"/></g>
+ <g fill="#8d754e"><path d="M455 440Q470 345 530 345Q590 345 605 440V520H455Z"/><circle cx="530" cy="330" r="39" fill="#c28c69"/><path d="M492 325Q493 280 535 288Q570 295 569 333Q536 306 492 325" fill="#493028"/></g>
+ <g fill="#586b8b"><path d="M585 430Q600 335 660 335Q720 335 735 430V520H585Z"/><circle cx="660" cy="320" r="39" fill="#d0a17b"/><path d="M622 315Q623 270 665 278Q700 285 699 323Q666 296 622 315" fill="#493028"/></g>
+ <g fill="#86513e"><path d="M710 410Q725 320 785 320Q845 320 860 410V520H710Z"/><circle cx="785" cy="305" r="39" fill="#c18c69"/><path d="M747 300Q748 255 790 263Q825 270 824 308Q791 281 747 300" fill="#493028"/></g>
+</g>
+<!-- Mary at centre -->
+<path d="M360 415Q375 285 450 285Q525 285 540 415V520H360Z" fill="#315b80" stroke="#101a2a" stroke-width="5"/><circle cx="450" cy="270" r="48" fill="#d1a17d" stroke="#101a2a" stroke-width="4"/><path d="M402 265Q400 200 452 205Q503 210 498 274Q455 236 402 265" fill="#e4ded2" stroke="#101a2a" stroke-width="4"/><path d="M425 325Q450 345 475 325" fill="none" stroke="#a8795f" stroke-width="4"/>
+<!-- tongues of flame -->
+<g fill="#ffcc57" stroke="#e78a22" stroke-width="3">
+ <path class="fire" d="M115 260Q85 220 116 190Q145 222 115 260Z"/><path class="fire" d="M240 275Q210 235 241 205Q270 237 240 275Z"/><path class="fire" d="M370 280Q340 240 371 210Q400 242 370 280Z"/><path class="fire" d="M530 280Q500 240 531 210Q560 242 530 280Z"/><path class="fire" d="M660 275Q630 235 661 205Q690 237 660 275Z"/><path class="fire" d="M785 260Q755 220 786 190Q815 222 785 260Z"/><path class="fire" d="M450 210Q420 170 451 140Q480 172 450 210Z"/>
+</g>
+<path d="M0 520H900" stroke="#b89a60" stroke-width="5"/>
+</svg>
