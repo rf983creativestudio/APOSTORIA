@@ -36,3 +36,14 @@ Nine profiles added in the 2025 expansion are sourced to the Holy See's Dicaster
 - https://www.causesanti.va/it/celebrazioni/canonizzazioni/2025/10/19.html
 - https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/09/07/250907a.html
 - https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/10/19/251019a.html
+
+
+## Individually researched 2024 canonisations
+
+Fourteen individual profiles cover the eight Franciscan friars and three Maronite laymen known as the Martyrs of Damascus, together with Giuseppe Allamano, Marie-Léonie Paradis and Elena Guerra. Their biographies and recognition dates are based on the official Holy See Dicastery page for the group and the official 2024 canonisation materials.
+
+- https://www.causesanti.va/it/santi-e-beati/martiri-damasco-ruiz-e-co-fratelli-massabki.html
+- https://www.causesanti.va/it/santi-e-beati/giuseppe-allamano.html
+- https://www.causesanti.va/it/santi-e-beati/marie-leonie-paradis.html
+- https://www.causesanti.va/it/santi-e-beati/elena-guerra.html
+- https://www.causesanti.va/it/notizie/notizie-2024/14-nuovi-santi.html
