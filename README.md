@@ -51,3 +51,6 @@ Feature availability and source coverage vary by page; readers should consult ea
 ## Christian History & Knowledge Atlas
 
 The [Knowledge Atlas](atlas.html) is a connected research workspace containing a searchable historical timeline, interactive map of historically significant locations, early Christian and later historical documents catalogue, church-tradition comparison directory, Christian art and symbolism guide, and an interactive curated knowledge graph. The map uses Leaflet and OpenStreetMap tiles and requires an internet connection for map tiles; the location directory remains available as a fallback. External document links point to third-party editions whose translations and rights statements remain with their respective hosts. Timeline dates may be approximate, and the atlas distinguishes historical evidence from later tradition and theological interpretation.
+
+
+Knowledge Atlas research scope: a growing, source-linked index rather than an exhaustive history. Chronological estimates, later traditions and historical evidence must be distinguished; external editions and translations require individual verification.
