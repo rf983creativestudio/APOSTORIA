@@ -3130,7 +3130,7 @@
     loadMore.textContent = "Load next " + Math.min(pageSize, list.length - visible.length) + " entries";
     results.innerHTML = visible.map((r,i) => `
       <article class="saint-card">
-        <div class="saint-card-top"><span>${esc(r.era)}</span><span>${r.biographyStatus ? (r.indexLabel || "CALENDAR INDEX · NOT A BIOGRAPHY") : "CURATED BIOGRAPHY"}</span></div>
+        <div class="saint-card-top"><span>${esc(r.era)}</span><span>${r.biographyStatus ? (r.indexLabel || "CALENDAR INDEX · NOT A BIOGRAPHY") : "CURATED PROFILE · BIOGRAPHY DEPTH VARIES"}</span></div>
         <h3>${esc(r.name)}</h3><p class="saint-dates">${esc(r.dates)} · ${esc(r.origin)}</p>
         <p>${esc(r.summary)}</p>
         <div class="saint-tags">${r.traditions.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
