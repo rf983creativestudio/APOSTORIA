@@ -25,3 +25,14 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+## Individually researched 2025 canonisations
+
+Nine profiles added in the 2025 expansion are sourced to the Holy See's Dicastery for the Causes of Saints and the Vatican Press Office's official canonisation notices and liturgical booklets. Each profile links to its relevant official source page. The profiles record Roman Catholic canonisation as Roman Catholic recognition, not as a universal declaration binding other Christian traditions.
+
+- https://www.causesanti.va/it/santi-e-beati/carlo-acutis.html
+- https://www.causesanti.va/it/santi-e-beati/pier-giorgio-frassati.html
+- https://www.causesanti.va/it/celebrazioni/canonizzazioni/2025/10/19.html
+- https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/09/07/250907a.html
+- https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/10/19/251019a.html
