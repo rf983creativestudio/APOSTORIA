@@ -3072,9 +3072,11 @@
     origin: "Not specified in the calendar source.", traditions, era: "Calendar index", roles: isCollective ? [...roles, "Collective commemoration"] : roles,
     recognition: recognizedBy ? ("The upstream calendar dataset attributes recognition to " + recognizedBy + (recognitionScope ? " (scope recorded as: " + recognitionScope + ")" : "") + ". This attribution is reported from that source and is not a claim of universal recognition.") : "Listed in a tradition-specific liturgical calendar dataset. This is not a claim of universal recognition or a separate formal canonisation decree.",
     summary: "A name recorded in the liturgical calendar. The source classifies this entry as " + roles.join(", ") + (isCollective ? ". This may be a collective commemoration rather than one individual." : "."),
-    history: "Commemoration: " + feasts.join("; ") + ". This is a calendar-index record, not a full scholarly biography. Dates shown are liturgical commemorations, not birth or death dates.",
+    history: "Commemoration: " + feasts.join("; ") + ". This is a source-attributed calendar research record, not a completed scholarly biography. The calendar supplies no verified birth/death dates or life narrative for this entry. Liturgical dates are commemorations, not life dates.",
+    researchStatus: urls.length ? "Source-linked index record: consult the linked life/reference and verify its claims independently." : "Calendar-only index record: no individual life URL was supplied in the imported source.",
+    biographyStatus: "A full individual biography has not yet been independently researched and written by LUMENORA.",
     feast: feasts.join("; "),
-    sources: [...urls.map(url => ["Linked life / reference", url]), ...sourceKeys.map(key => [key === "oca_julian" ? "Orthodox Church in America (OCA) base calendar" : key === "neobyzantine_hagiographies" ? "Neobyzantine hagiography index (metadata only)" : key + " calendar dataset", key === "oca_julian" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/oca_julian.json" : key === "neobyzantine_hagiographies" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/neobyzantine_hagiographies.json" : "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/traditions/" + key + "_saints.json"])]
+    sources: [...urls.map(url => ["Open linked life / reference", url]), ...sourceKeys.map(key => [key === "oca_julian" ? "Orthodox Church in America (OCA) base calendar" : key === "neobyzantine_hagiographies" ? "Neobyzantine hagiography index (metadata only)" : key + " calendar dataset", key === "oca_julian" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/oca_julian.json" : key === "neobyzantine_hagiographies" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/neobyzantine_hagiographies.json" : "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/traditions/" + key + "_saints.json"])]
   })));
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
@@ -3101,8 +3103,8 @@
         <p>${esc(r.summary)}</p>
         <div class="saint-tags">${r.traditions.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
         <details><summary>Read profile &amp; research notes</summary>
-          <dl><dt>Recognition</dt><dd>${esc(r.recognition)}</dd><dt>Life and work</dt><dd>${esc(r.history)}</dd><dt>Roles</dt><dd>${esc(r.roles.join(", "))}</dd><dt>Commemoration</dt><dd>${esc(r.feast)}</dd><dt>Other names</dt><dd>${esc(r.aliases.join("; "))}</dd></dl>
-          <div class="saint-source-links"><strong>Research starting points</strong>${r.sources.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join("")}</div>
+          <dl><dt>Recognition</dt><dd>${esc(r.recognition)}</dd><dt>Life and work / calendar evidence</dt><dd>${esc(r.history)}</dd>${r.researchStatus?'<dt>Research status</dt><dd>'+esc(r.researchStatus)+'</dd>':''}${r.biographyStatus?'<dt>Biography status</dt><dd>'+esc(r.biographyStatus)+'</dd>':''}<dt>Roles</dt><dd>${esc(r.roles.join(", "))}</dd><dt>Commemoration</dt><dd>${esc(r.feast)}</dd><dt>Other names</dt><dd>${esc(r.aliases.join("; "))}</dd></dl>
+          <div class="saint-source-links"><strong>Source links and research starting points</strong>${r.sources.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join("")}</div>
         </details>
       </article>`).join("");
   }
