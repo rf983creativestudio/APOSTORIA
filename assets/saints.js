@@ -2995,6 +2995,71 @@
     ]
   }
 ]);
+  records.push(...[
+  {
+    "name": "John of the Cross",
+    "aliases": [
+      "Juan de la Cruz"
+    ],
+    "dates": "1542–1591",
+    "origin": "Fontiveros; Segovia, Spain",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Carmelite",
+      "Mystic",
+      "Theologian",
+      "Poet"
+    ],
+    "recognition": "Canonised in 1726; declared Doctor of the Church in 1926 by the Catholic Church.",
+    "summary": "Carmelite friar, poet and spiritual writer who worked with Teresa of Ávila in the reform of the Carmelite order.",
+    "history": "His poems, commentaries and letters are primary sources for his mystical theology; accounts of imprisonment and reform belong to a documented but contested institutional context.",
+    "feast": "14 December",
+    "sources": [
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  },
+  {
+    "name": "Philip Neri",
+    "aliases": [
+      "Filippo Neri"
+    ],
+    "dates": "1515–1595",
+    "origin": "Florence; Rome, Italy",
+    "traditions": [
+      "Roman Catholic"
+    ],
+    "era": "Early modern",
+    "roles": [
+      "Priest",
+      "Founder",
+      "Spiritual guide"
+    ],
+    "recognition": "Canonised in 1622 by Pope Gregory XV.",
+    "summary": "Priest and spiritual guide in Rome who founded the Congregation of the Oratory, known for pastoral care, teaching and joyful communal prayer.",
+    "history": "His letters, sayings and early biographies provide evidence for his ministry; anecdotes should be distinguished from contemporary documentation.",
+    "feast": "26 May",
+    "sources": [
+      [
+        "Vatican — Dicastery for the Causes of Saints",
+        "https://www.causesanti.va/"
+      ],
+      [
+        "Oxford Dictionary of Saints — research reference",
+        "https://global.oup.com/academic/product/the-oxford-dictionary-of-saints-9780199596607"
+      ]
+    ]
+  }
+]);
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty");
