@@ -57,3 +57,8 @@ Twelve individual profiles cover all people canonised by Pope Francis in 2022: t
 - https://www.causesanti.va/it/celebrazioni/canonizzazioni/2022/10/09.html
 - https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/05/15/220515a.html
 - https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/10/09/221009a.html
+
+
+## Limits of imported calendar index data
+
+The transformed calendar compilation contains 4,716 entries. These are not 4,716 verified individual biographies or necessarily 4,716 unique historical persons. The source data includes collective commemorations, feast-day records, tradition-specific recognition labels and varying levels of external references. LUMENORA preserves source attribution and liturgical dates, and labels index-only records as such. No biographical details, miracles, life dates or universal recognition status should be inferred solely from a calendar entry.
