@@ -33,3 +33,10 @@ Calendar-index records are not automatically full biographies or claims of unive
 ## Saints directory research status
 
 The Saints directory combines 173 curated profile records with 4,716 imported calendar-index entries before overlap filtering. The imported calendar data is a liturgical index, not a complete biography corpus. It contains collective commemorations and entries whose source data supplies only a name, tradition, role, feast date and sometimes an external life/reference URL. The site labels these records transparently and does not generate invented life stories, dates, miracles or canonisation claims. A source-linked record is a research starting point, not an assertion that LUMENORA has independently verified every claim. Full scholarly biographies require individual source review and editorial writing.
+
+
+## Saints research expansion — consolidated edition
+
+The curated Saints catalogue now contains 205 individually structured profile records. The current editorial expansion adds researched coverage of Coptic and Egyptian desert monasticism, Armenian Christian history, Ethiopian Orthodox monastic traditions, the traditional Ethiopian Nine Saints, and Syriac Christian theology. Newly researched profiles include Pachomius, Macarius the Great, Shenoute, Bishoy, Arsenius, Ammonius, John the Dwarf, Moses the Black, Serapion of Thmuis, Gregory the Illuminator, Mesrop Mashtots, Gregory of Narek, Nerses Shnorhali, Täklä Haymanot, Ewostatewos, Samuel of Waldebba, Jacob of Serugh, and individually labelled figures associated with the Nine Saints tradition.
+
+The imported calendar compilation remains 4,716 index records, not 4,716 verified biographies. It includes 737 collective commemorations and 3,594 entries with external references before overlap filtering. For several early Ethiopian saints, the primary surviving Lives were composed centuries after the period they describe; those profiles explicitly distinguish ecclesiastical tradition from contemporary historical evidence. Duplicate curated names are filtered and the catalogue's profile count is based on the individual record set, not calendar index entries.
