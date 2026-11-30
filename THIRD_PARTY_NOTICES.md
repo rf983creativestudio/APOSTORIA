@@ -62,3 +62,10 @@ Twelve individual profiles cover all people canonised by Pope Francis in 2022: t
 ## Limits of imported calendar index data
 
 The transformed calendar compilation contains 4,716 entries. These are not 4,716 verified individual biographies or necessarily 4,716 unique historical persons. The source data includes collective commemorations, feast-day records, tradition-specific recognition labels and varying levels of external references. LUMENORA preserves source attribution and liturgical dates, and labels index-only records as such. No biographical details, miracles, life dates or universal recognition status should be inferred solely from a calendar entry.
+
+
+## Additional research sources and scope
+
+The latest curated profile expansion uses the Coptic Orthodox Church's historical overview; the Claremont Coptic Encyclopedia; the Encyclopaedia Aethiopica; the Dictionary of African Christian Biography; the Library of Congress; Encyclopaedia Iranica; the USCCB; Armenian ecclesiastical sources; the Oxford and Cambridge academic research literature; and Syriac manuscript catalogues. These sources are linked from individual records where applicable.
+
+The Ethiopian Nine Saints are presented as figures of Ethiopian Orthodox tradition, not as a group whose fifth- or sixth-century personal biographies can all be independently reconstructed. The Encyclopaedia Aethiopica notes that the surviving hagiographies are substantially later than the period described and that the names and group composition vary between sources. Their profiles therefore state the limits of the evidence. The same principle applies to the Desert Fathers: sayings collections and later Lives are identified as such, and homonymous figures are not conflated.
