@@ -3094,6 +3094,22 @@
     feast: feasts.join("; "),
     sources: [...urls.map(url => ["Open linked life / reference", url]), ...sourceKeys.map(key => [key === "oca_julian" ? "Orthodox Church in America (OCA) base calendar" : key === "neobyzantine_hagiographies" ? "Neobyzantine hagiography index (metadata only)" : key + " calendar dataset", key === "oca_julian" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/oca_julian.json" : key === "neobyzantine_hagiographies" ? "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/neobyzantine_hagiographies.json" : "https://github.com/nikolareljin/orthodox-calendar/blob/main/backend/app/data/traditions/" + key + "_saints.json"])]
   })));
+  const vaticanIndexUrl = "https://www.vatican.va/news_services/liturgy/saints/index_saints_en.html";
+  const alreadyListed = new Set(records.map(r => normalizeName(r.name)));
+  records.push(...(window.LUMENORA_VATICAN_INDEX || [])
+    .filter(name => !alreadyListed.has(normalizeName(name)))
+    .map(name => ({
+      name, aliases: [], dates: "Not supplied in the canonisation index.",
+      origin: "Not supplied in this index record.",
+      traditions: ["Roman Catholic"], era: "Calendar index", roles: ["Saint"],
+      recognition: "Listed by the Holy See among saints canonised during the pontificate of Pope John Paul II. This is a Roman Catholic recognition record, not a claim of universal recognition by every Christian tradition.",
+      summary: "A saint named in the Vatican's historical canonisation list. LUMENORA has added this source-linked index entry; a full individual biography has not yet been independently researched.",
+      history: "The Vatican historical list records this person among canonisations during the pontificate of John Paul II. This index entry does not infer a birth date, death date, feast day, birthplace or life narrative where those details have not yet been separately checked.",
+      researchStatus: "Official-source index record. Consult the Vatican list for the canonisation context; a dedicated biography and additional primary sources remain to be researched.",
+      biographyStatus: "A full individual biography has not yet been independently researched and written by LUMENORA.",
+      feast: "Not supplied in this canonisation index record.",
+      sources: [["Holy See — Saints canonised during the pontificate of John Paul II", vaticanIndexUrl]]
+    })));
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role"), recordStatus = $("saints-status");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty"), loadMore = $("saints-load-more");
