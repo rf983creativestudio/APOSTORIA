@@ -3062,7 +3062,7 @@
 ]);
   records.push(...(window.LUMENORA_CALENDAR_SAINTS || []).map(([name, traditions, roles, feasts, urls, sourceKeys, recognizedBy, recognitionScope, isCollective]) => ({
     name, aliases: [], dates: "Historical dates are not supplied in this calendar index.",
-    origin: "Not specified in the calendar source.", traditions, era: "Calendar index", roles,
+    origin: "Not specified in the calendar source.", traditions, era: "Calendar index", roles: isCollective ? [...roles, "Collective commemoration"] : roles,
     recognition: recognizedBy ? ("The upstream calendar dataset attributes recognition to " + recognizedBy + (recognitionScope ? " (scope recorded as: " + recognitionScope + ")" : "") + ". This attribution is reported from that source and is not a claim of universal recognition.") : "Listed in a tradition-specific liturgical calendar dataset. This is not a claim of universal recognition or a separate formal canonisation decree.",
     summary: "A name recorded in the liturgical calendar. The source classifies this entry as " + roles.join(", ") + (isCollective ? ". This may be a collective commemoration rather than one individual." : "."),
     history: "Commemoration: " + feasts.join("; ") + ". This is a calendar-index record, not a full scholarly biography. Dates shown are liturgical commemorations, not birth or death dates."
@@ -3071,7 +3071,9 @@
   })));
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role");
-  const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty");
+  const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty"), loadMore = $("saints-load-more");
+  const pageSize = 60;
+  let shown = pageSize;
   const esc = value => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
   function render(){
     const q = search.value.trim().toLowerCase();
@@ -3080,9 +3082,12 @@
       return (!q || hay.includes(q)) && (!tradition.value || r.traditions.includes(tradition.value)) && (!era.value || r.era===era.value) && (!role.value || r.roles.includes(role.value));
     });
     $("saints-count").textContent = records.length;
-    status.textContent = "Showing " + list.length + " of " + records.length + " directory entries in this expanding research catalogue. It is not a complete global count.";
+    const visible = list.slice(0, shown);
+    status.textContent = "Showing " + visible.length + " of " + list.length + " matching entries (" + records.length + " total directory entries). This is an expanding research catalogue, not a complete global count.";
     empty.hidden = list.length !== 0;
-    results.innerHTML = list.map((r,i) => `
+    loadMore.hidden = visible.length >= list.length;
+    loadMore.textContent = "Load next " + Math.min(pageSize, list.length - visible.length) + " entries";
+    results.innerHTML = visible.map((r,i) => `
       <article class="saint-card">
         <div class="saint-card-top"><span>${esc(r.era)}</span><span>PROFILE ${String(i+1).padStart(2,"0")}</span></div>
         <h3>${esc(r.name)}</h3><p class="saint-dates">${esc(r.dates)} · ${esc(r.origin)}</p>
@@ -3094,6 +3099,7 @@
         </details>
       </article>`).join("");
   }
-  [search,tradition,era,role].forEach(el=>el.addEventListener("input",render));
+  [search,tradition,era,role].forEach(el=>el.addEventListener("input",()=>{shown=pageSize;render();}));
+  loadMore.addEventListener("click",()=>{shown+=pageSize;render();});
   render();
 })();
