@@ -3099,7 +3099,7 @@
   records.push(...(window.LUMENORA_VATICAN_INDEX || [])
     .filter(name => !alreadyListed.has(normalizeName(name)))
     .map(name => ({
-      name, aliases: [], dates: "Not supplied in the canonisation index.",
+      name, indexLabel: "VATICAN CANONISATION INDEX · NOT A BIOGRAPHY", aliases: [], dates: "Not supplied in the canonisation index.",
       origin: "Not supplied in this index record.",
       traditions: ["Roman Catholic"], era: "Calendar index", roles: ["Saint"],
       recognition: "Listed by the Holy See among saints canonised during the pontificate of Pope John Paul II. This is a Roman Catholic recognition record, not a claim of universal recognition by every Christian tradition.",
@@ -3130,7 +3130,7 @@
     loadMore.textContent = "Load next " + Math.min(pageSize, list.length - visible.length) + " entries";
     results.innerHTML = visible.map((r,i) => `
       <article class="saint-card">
-        <div class="saint-card-top"><span>${esc(r.era)}</span><span>${r.biographyStatus ? "CALENDAR INDEX · NOT A BIOGRAPHY" : "CURATED BIOGRAPHY"}</span></div>
+        <div class="saint-card-top"><span>${esc(r.era)}</span><span>${r.biographyStatus ? (r.indexLabel || "CALENDAR INDEX · NOT A BIOGRAPHY") : "CURATED BIOGRAPHY"}</span></div>
         <h3>${esc(r.name)}</h3><p class="saint-dates">${esc(r.dates)} · ${esc(r.origin)}</p>
         <p>${esc(r.summary)}</p>
         <div class="saint-tags">${r.traditions.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
