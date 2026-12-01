@@ -61,15 +61,15 @@ Knowledge Atlas research scope: a growing, source-linked index rather than an ex
 
 ## Saints biography research inventory
 
-The machine-readable [`saints biography research inventory`](assets/saints-biography-research-index.json) records all 4,716 imported calendar source rows, the 3,594 rows with outbound reference URLs, the 1,122 rows without an outbound life/reference URL, all 737 collective commemorations, the source datasets, and the 77 expanded biography supplements now published in fourteen batches. The calendar references are research leads, not verified biographies; many point to general reference pages and require individual source assessment. This inventory is not described as 5,017 completed biographies.
+The machine-readable [`saints biography research inventory`](assets/saints-biography-research-index.json) records the imported calendar source rows, outbound reference coverage, collective commemorations and source datasets. The consolidated biography collection currently contains 105 expanded individual biographies across eighteen published batches. The calendar references are research leads, not verified biographies; many point to general reference pages and require individual source assessment. This inventory is not described as 5,017 completed biographies.
 
 
 ## Biography research progress
 
-Sixteen published biography batches now contain 85 expanded, source-linked biographies. Batch 12 adds five Coptic and Eastern Orthodox profiles; batch 13 adds five Indian Christian biographies grounded in Vatican and USCCB material. The 5,017 catalogue entries are still not 5,017 completed biographies; each new entry is added only when its identity and source trail can be responsibly described.
+The expanded collection currently contains 105 individual, source-linked biographies across eighteen batches. Batch 18 adds Perpetua, Moses the Black, Cyprian of Carthage, Athanasius of Alexandria, Ephrem the Syrian, Macrina the Younger, Isaac of Nineveh, Gregory of Narek, John Chrysostom and Basil of Caesarea. The 5,017 catalogue entries are not 5,017 completed biographies; each new profile is added only when its identity and source trail can be responsibly described.
 
 
-The consolidated [`SAINTS-BIOGRAPHIES-COLLECTION.md`](SAINTS-BIOGRAPHIES-COLLECTION.md) contains all 95 expanded biographies currently published across seventeen batches. Batch 13's five Indian Christian profiles have a dedicated [source audit](assets/saints-biography-batch-13-research.json).
+The consolidated [`SAINTS-BIOGRAPHIES-COLLECTION.md`](SAINTS-BIOGRAPHIES-COLLECTION.md) contains all 105 expanded biographies currently published across eighteen batches. Batch 13's five Indian Christian profiles have a dedicated [source audit](assets/saints-biography-batch-13-research.json).
 
 
 ## Latest biography expansion — batch 17
@@ -80,3 +80,14 @@ The expanded collection now contains **105 individual biographies across 18 rele
 ## Early Christianity expansion — batch 18
 
 The expanded biography collection now contains **105 individual biographies across 18 releases**. Batch 18 adds Perpetua, Moses the Black, Cyprian of Carthage, Athanasius of Alexandria, Ephrem the Syrian, Macrina the Younger, Isaac of Nineveh, Gregory of Narek, John Chrysostom and Basil of Caesarea. These profiles deepen APOSTORIA’s coverage of early North African, Egyptian, Syriac, Armenian and Cappadocian Christianity. The consolidated collection is [SAINTS-BIOGRAPHIES-COLLECTION.md](SAINTS-BIOGRAPHIES-COLLECTION.md), and the research audit is [assets/saints-biography-batch-18-research.json](assets/saints-biography-batch-18-research.json).
+
+
+## Phase 1 — Research Foundation
+
+The [Research Foundation](research-foundation.html) adds three searchable collections:
+
+- **Christian Encyclopedia:** 28 orientation entries covering scripture, theology, worship, institutions, movements, councils and Christian traditions.
+- **Church Fathers & Early Christian Writers:** 24 concise profiles spanning early Christian communities, Greek and Latin writers, Syriac Christianity and later Byzantine and Armenian voices. The term “Church Fathers” is treated as historically and confessionally variable.
+- **Primary Sources Library:** 22 document guides spanning early Christian letters and manuals, apologetic and theological works, councils and creeds, monastic rules, Reformation confessions and modern church documents.
+
+Each record includes a research link and a short context note. These are curated starting points, not a claim of exhaustive coverage or a substitute for critical editions. Source editions, translations, dates and copyright conditions should be checked before quotation or reuse. The Research Foundation is static, searchable in the browser and requires no account or paid service.
