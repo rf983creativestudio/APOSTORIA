@@ -21,6 +21,8 @@ The worldwide [Saints & Holy People directory](saints.html) currently displays *
 
 The calendar compilation currently includes **737 collective commemorations** and **3,594 entries with an external reference URL before name-overlap filtering**. These figures describe the imported source data, not independently verified biographies. A source link is a research starting point, not proof that every linked claim has been independently checked by LUMENORA. The directory visibly distinguishes curated biographies from calendar-only entries and preserves tradition, feast date and available source provenance.
 
+The first expanded biographical release adds **11 individual, source-grounded profiles** from Holy See biographies: Marguerite Bourgeoys, Jeanne Delanoue, Paola Frassinetti, Francis Anthony Fasani, Lawrence Ruiz, Dominic Ibáñez de Erquicia, James Kyushei Tomonaga, Simón de Rojas, Rose Philippine Duchesne, Magdalen of Canossa and Clelia Barbieri. Their summaries are published in `assets/saints-biographies-batch-1.js`, loaded by the Saints page, and linked to the Vatican source notices. These are church-published biographies, not independently peer-reviewed academic biographies. The remaining catalogue entries still require individual research; the 5,000-entry count must not be confused with biography completion.
+
 The directory also includes dedicated [Apostles](apostles.html) and [Saints of India](saints-india.html) collections. The India collection separates Indian-born and Indian-origin people from missionaries and other figures connected with India. Recognition labels such as Servant of God, Venerable, Blessed/beatified and canonised saint are not interchangeable.
 
 ## 2026 cause-status discipline
