@@ -1,6 +1,6 @@
 # APOSTORIA
 
-> Repository slug is still `LUMENORA`; the public repository rename is pending. The deployed GitHub Pages path therefore remains `/LUMENORA/` until the repository is renamed in GitHub settings.
+> Repository slug is still `APOSTORIA`; the public repository rename is pending. The deployed GitHub Pages path therefore remains `/APOSTORIA/` until the repository is renamed in GitHub settings.
 
 **What Is the World Worth Without the Soul?**
 
@@ -8,8 +8,8 @@ APOSTORIA is an independent worldwide knowledge and research platform exploring 
 
 ## Website and publishing
 
-- Live website: https://rf983creativestudio.github.io/LUMENORA/
-- Repository: https://github.com/rf983creativestudio/LUMENORA
+- Live website: https://rf983creativestudio.github.io/APOSTORIA/
+- Repository: https://github.com/rf983creativestudio/APOSTORIA
 - Built with static HTML, CSS and JavaScript.
 - GitHub Pages deployment uses branch `main` and repository root; no build step is required.
 
