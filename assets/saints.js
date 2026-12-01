@@ -3179,7 +3179,7 @@
     record.biographyDepth = "Expanded source-grounded biography";
   }
   const $ = id => document.getElementById(id);
-  const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role"), recordStatus = $("saints-status");
+  const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role"), recordStatus = $("saints-record-type");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty"), loadMore = $("saints-load-more");
   const pageSize = 60;
   let shown = pageSize;
