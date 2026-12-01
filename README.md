@@ -66,7 +66,7 @@ The machine-readable [`saints biography research inventory`](assets/saints-biogr
 
 ## Biography research progress
 
-Fourteen published biography batches now contain 77 expanded, source-linked biographies. Batch 12 adds five Coptic and Eastern Orthodox profiles; batch 13 adds five Indian Christian biographies grounded in Vatican and USCCB material. The 5,017 catalogue entries are still not 5,017 completed biographies; each new entry is added only when its identity and source trail can be responsibly described.
+Fifteen published biography batches now contain 81 expanded, source-linked biographies. Batch 12 adds five Coptic and Eastern Orthodox profiles; batch 13 adds five Indian Christian biographies grounded in Vatican and USCCB material. The 5,017 catalogue entries are still not 5,017 completed biographies; each new entry is added only when its identity and source trail can be responsibly described.
 
 
 The consolidated [`SAINTS-BIOGRAPHIES-COLLECTION.md`](SAINTS-BIOGRAPHIES-COLLECTION.md) contains all 72 expanded biographies currently published across thirteen batches. Batch 13's five Indian Christian profiles have a dedicated [source audit](assets/saints-biography-batch-13-research.json).
