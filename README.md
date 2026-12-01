@@ -61,9 +61,12 @@ Knowledge Atlas research scope: a growing, source-linked index rather than an ex
 
 ## Saints biography research inventory
 
-The machine-readable [`saints biography research inventory`](assets/saints-biography-research-index.json) records all 4,716 imported calendar source rows, the 3,594 rows with outbound reference URLs, the 1,122 rows without an outbound life/reference URL, all 737 collective commemorations, the source datasets, and the 62 expanded biography supplements already published in eleven batches. The calendar references are research leads, not verified biographies; many point to general reference pages and require individual source assessment. This inventory is not described as 5,017 completed biographies.
+The machine-readable [`saints biography research inventory`](assets/saints-biography-research-index.json) records all 4,716 imported calendar source rows, the 3,594 rows with outbound reference URLs, the 1,122 rows without an outbound life/reference URL, all 737 collective commemorations, the source datasets, and the 72 expanded biography supplements now published in thirteen batches. The calendar references are research leads, not verified biographies; many point to general reference pages and require individual source assessment. This inventory is not described as 5,017 completed biographies.
 
 
 ## Biography research progress
 
 Thirteen published biography batches now contain 72 expanded, source-linked biographies. Batch 12 adds five Coptic and Eastern Orthodox profiles; batch 13 adds five Indian Christian biographies grounded in Vatican and USCCB material. The 5,017 catalogue entries are still not 5,017 completed biographies; each new entry is added only when its identity and source trail can be responsibly described.
+
+
+The consolidated [`SAINTS-BIOGRAPHIES-COLLECTION.md`](SAINTS-BIOGRAPHIES-COLLECTION.md) contains all 72 expanded biographies currently published across thirteen batches. Batch 13's five Indian Christian profiles have a dedicated [source audit](assets/saints-biography-batch-13-research.json).
