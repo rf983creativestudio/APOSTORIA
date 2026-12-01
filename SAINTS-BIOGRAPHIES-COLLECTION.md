@@ -2,7 +2,7 @@
 
 A consolidated export of every expanded biography published in the APOSTORIA biography batches. This is the complete set currently researched and integrated; it does **not** claim that every entry in the larger saints catalogue already has a full biography.
 
-**Current total: 85 individual biography records across 16 batches.**
+**Current total: 95 individual biography records across 17 batches.**
 
 ## Editorial note
 
@@ -1265,4 +1265,4 @@ Agnes Gonxha Bojaxhiu, later known as Teresa of Calcutta, was born on 26 August 
 - Batch 13: 5 biographies
 - Batch 14: 5 biographies
 - Batch 15: 4 biographies
-- Batch 16: 4 biographies
+- Batch 16: 4 biographies\n- Batch 17: 10 biographies
