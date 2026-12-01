@@ -58,3 +58,7 @@ The [Knowledge Atlas](atlas.html) is a connected research workspace containing a
 
 
 Knowledge Atlas research scope: a growing, source-linked index rather than an exhaustive history. Chronological estimates, later traditions and historical evidence must be distinguished; external editions and translations require individual verification.
+
+## Saints biography research inventory
+
+The machine-readable [`saints biography research inventory`](assets/saints-biography-research-index.json) records all 4,716 imported calendar source rows, the 3,594 rows with outbound reference URLs, the 1,122 rows without an outbound life/reference URL, all 737 collective commemorations, the source datasets, and the 62 expanded biography supplements already published in eleven batches. The calendar references are research leads, not verified biographies; many point to general reference pages and require individual source assessment. This inventory is not described as 5,017 completed biographies.
