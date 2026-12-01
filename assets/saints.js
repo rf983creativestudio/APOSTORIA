@@ -3115,6 +3115,9 @@
     const supplement = researchedBiographies[record.name];
     if (!supplement) continue;
     Object.assign(record, supplement);
+    record.summary = supplement.summary || (supplement.biography.slice(0, 205).trim() + "…");
+    delete record.biographyStatus;
+    delete record.indexLabel;
     record.biographyDepth = "Expanded source-grounded biography";
   }
   const $ = id => document.getElementById(id);
