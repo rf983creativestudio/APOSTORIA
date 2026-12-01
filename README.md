@@ -1,25 +1,25 @@
-# LUMENORA
+# APOSTORIA
 
 **What Is the World Worth Without the Soul?**
 
-LUMENORA is an independent worldwide knowledge and research platform exploring Christian scriptures, ideas, history, traditions, people and places. It is officially owned and developed by **RF983 Creative Studios**.
+APOSTORIA is an independent worldwide knowledge and research platform exploring Christian scriptures, ideas, history, traditions, people and places. It is officially owned and developed by **RF983 Creative Studios**.
 
 ## Website and publishing
 
-- Live website: https://rf983creativestudio.github.io/LUMENORA/
-- Repository: https://github.com/rf983creativestudio/LUMENORA
+- Live website: https://rf983creativestudio.github.io/APOSTORIA/
+- Repository: https://github.com/rf983creativestudio/APOSTORIA
 - Built with static HTML, CSS and JavaScript.
 - GitHub Pages deployment uses branch `main` and repository root; no build step is required.
 
 ## Editorial approach
 
-See [Editorial Policy](editorial-policy.html). LUMENORA distinguishes biblical texts, historical evidence, official church teaching, scholarly interpretation, traditional belief and devotional reflection. It is not a church, denomination or religious authority. Profiles identify the tradition and scope of recognition rather than implying a universal Christian register.
+See [Editorial Policy](editorial-policy.html). APOSTORIA distinguishes biblical texts, historical evidence, official church teaching, scholarly interpretation, traditional belief and devotional reflection. It is not a church, denomination or religious authority. Profiles identify the tradition and scope of recognition rather than implying a universal Christian register.
 
 ## Saints directory — current scope
 
 The worldwide [Saints & Holy People directory](saints.html) currently displays **5,017 directory entries**: **252 curated profile-level records of varying depth (not all complete biographies)**, **4,710 calendar/index-era records after deduplication and biography upgrades**, and **55 Vatican canonisation-index-only entries**. The imported calendar component originates from 15 source datasets in the [Orthodox Calendar project](https://github.com/nikolareljin/orthodox-calendar); the index-era figure also includes Vatican-list names that have been upgraded with individual biographies. The Holy See historical list contains 98 names; 43 are already represented by curated or calendar-derived records and are not duplicated. The remaining 55 Vatican-only entries are explicitly marked as canonisation-index records, not completed biographies. The 5,017 figure is a catalogue-entry count, not a definitive count of unique saints worldwide.
 
-The calendar compilation currently includes **737 collective commemorations** and **3,594 entries with an external reference URL before name-overlap filtering**. These figures describe the imported source data, not independently verified biographies. A source link is a research starting point, not proof that every linked claim has been independently checked by LUMENORA. The directory visibly distinguishes curated biographies from calendar-only entries and preserves tradition, feast date and available source provenance.
+The calendar compilation currently includes **737 collective commemorations** and **3,594 entries with an external reference URL before name-overlap filtering**. These figures describe the imported source data, not independently verified biographies. A source link is a research starting point, not proof that every linked claim has been independently checked by APOSTORIA. The directory visibly distinguishes curated biographies from calendar-only entries and preserves tradition, feast date and available source provenance.
 
 The first eleven expanded biographical releases add **62 individual, source-grounded profiles** from Holy See biographies: Marguerite Bourgeoys, Jeanne Delanoue, Paola Frassinetti, Francis Anthony Fasani, Lawrence Ruiz, Dominic Ibáñez de Erquicia, James Kyushei Tomonaga, Simón de Rojas, Rose Philippine Duchesne, Magdalen of Canossa and Clelia Barbieri; Gaspar Bertoni, Richard Pampuri, Marie Marguerite d’Youville, Raphael Kalinowski, Claude La Colombière, Claudine Thévenet, Teresa de los Andes, Eugene de Mazenod, Jean-Gabriel Perboyre and Teresa Benedicta of the Cross (Edith Stein); Josephine Bakhita, Katharine Drexel, Daniel Comboni, Josef Freinademetz and Gianna Beretta Molla; Giuseppe Moscati, Mary Faustina Kowalska, Marcellin Champagnat, John Calabria and Agostina Livia Pietrantoni; Giuseppe Maria Tomasi, Eustochia Smeraldo Calafato, Ezequiel Moreno y Díaz and Mutien-Marie Wiaux; Miguel Febres Cordero, María Rosa Molas y Vallvé and Enrique de Ossó y Cervelló; Luigi Scrosoppi, Agostino Roscelli, Bernard of Corleone and Rafqa Pietra Choboq Ar-Rayès; Luigi Orione, Hannibal Mary di Francia, Josep Manyanet y Vives, Nimatullah Kassab Al-Hardini and Paola Elisabetta Cerioli; Joseph Marello, Paula Montal Fornés de San José de Calasanz, Léonie Françoise de Sales Aviat, Maria Crescentia Höss and Ignatius of Santhià; Alphonsus de Orozco, Humilis de Bisignano, Benedetta Cambiagio Frassinello, Pauline of the Agonizing Heart of Jesus and Gaetano Errico; Pedro Poveda Castroverde, José María Rubio y Peralta, Genoveva Torres Morales, Ángela de la Cruz and Maria De Mattias. Their summaries are published in `assets/saints-biographies-batch-1.js` and `assets/saints-biographies-batch-2.js` and `assets/saints-biographies-batch-3.js` and `assets/saints-biographies-batch-4.js` and `assets/saints-biographies-batch-5.js` and `assets/saints-biographies-batch-6.js` and `assets/saints-biographies-batch-7.js` and `assets/saints-biographies-batch-8.js` and `assets/saints-biographies-batch-9.js` and `assets/saints-biographies-batch-10.js` and `assets/saints-biographies-batch-11.js`, loaded by the Saints page, and linked to the Vatican source notices. These are church-published biographies, not independently peer-reviewed academic biographies. The remaining catalogue entries still require individual research; the 5,004-entry count must not be confused with biography completion.
 
@@ -35,7 +35,7 @@ This is a growing research catalogue, not a definitive census of all saints in e
 
 ## Third-party data and licensing
 
-The imported calendar data is attributed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). LUMENORA preserves source attribution and the MIT licence notice for the upstream Orthodox Calendar project. External Bible and research sources have their own licences and terms; see the relevant reader pages and notices.
+The imported calendar data is attributed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). APOSTORIA preserves source attribution and the MIT licence notice for the upstream Orthodox Calendar project. External Bible and research sources have their own licences and terms; see the relevant reader pages and notices.
 
 ## Main features
 
