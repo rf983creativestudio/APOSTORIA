@@ -1,5 +1,5 @@
 /* LUMENORA researched biography supplement — batch 1.
-   Nine individual profiles expanded from the Holy See's published biographical
+   Eleven individual profiles expanded from the Holy See's published biographical
    notices for canonisations under John Paul II. These are church-published
    biographical sources; historical claims are attributed accordingly. */
 window.LUMENORA_BIOGRAPHIES = {
