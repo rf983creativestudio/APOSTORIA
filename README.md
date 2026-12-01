@@ -86,8 +86,8 @@ The expanded biography collection now contains **105 individual biographies acro
 
 The [Research Foundation](research-foundation.html) adds three searchable collections:
 
-- **Christian Encyclopedia:** 28 orientation entries covering scripture, theology, worship, institutions, movements, councils and Christian traditions.
+- **Christian Encyclopedia:** 29 orientation entries covering scripture, theology, worship, institutions, movements, councils and Christian traditions.
 - **Church Fathers & Early Christian Writers:** 24 concise profiles spanning early Christian communities, Greek and Latin writers, Syriac Christianity and later Byzantine and Armenian voices. The term “Church Fathers” is treated as historically and confessionally variable.
-- **Primary Sources Library:** 22 document guides spanning early Christian letters and manuals, apologetic and theological works, councils and creeds, monastic rules, Reformation confessions and modern church documents.
+- **Primary Sources Library:** 23 document guides spanning early Christian letters and manuals, apologetic and theological works, councils and creeds, monastic rules, Reformation confessions and modern church documents.
 
 Each record includes a research link and a short context note. These are curated starting points, not a claim of exhaustive coverage or a substitute for critical editions. Source editions, translations, dates and copyright conditions should be checked before quotation or reuse. The Research Foundation is static, searchable in the browser and requires no account or paid service.
