@@ -3128,7 +3128,7 @@
       feast: "Not supplied in this canonisation index record.",
       sources: [["Holy See — Saints canonised during the pontificate of John Paul II", vaticanIndexUrl]]
     })));
-  const researchedBiographies = Object.assign({}, window.LUMENORA_BIOGRAPHIES || {}, window.LUMENORA_BIOGRAPHIES_BATCH_2 || {}, window.LUMENORA_BIOGRAPHIES_BATCH_3 || {}, window.LUMENORA_BIOGRAPHIES_BATCH_4 || {});
+  const researchedBiographies = Object.assign({}, window.LUMENORA_BIOGRAPHIES || {}, window.LUMENORA_BIOGRAPHIES_BATCH_2 || {}, window.LUMENORA_BIOGRAPHIES_BATCH_3 || {}, window.LUMENORA_BIOGRAPHIES_BATCH_4 || {}, window.LUMENORA_BIOGRAPHIES_BATCH_5 || {});
   for (const record of records) {
     const supplement = researchedBiographies[record.name];
     if (!supplement) continue;
