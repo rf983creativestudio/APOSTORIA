@@ -3110,6 +3110,13 @@
       feast: "Not supplied in this canonisation index record.",
       sources: [["Holy See — Saints canonised during the pontificate of John Paul II", vaticanIndexUrl]]
     })));
+  const researchedBiographies = window.LUMENORA_BIOGRAPHIES || {};
+  for (const record of records) {
+    const supplement = researchedBiographies[record.name];
+    if (!supplement) continue;
+    Object.assign(record, supplement);
+    record.biographyDepth = "Expanded source-grounded biography";
+  }
   const $ = id => document.getElementById(id);
   const search = $("saints-search"), tradition = $("saints-tradition"), era = $("saints-era"), role = $("saints-role"), recordStatus = $("saints-status");
   const results = $("saints-results"), status = $("saints-status"), empty = $("saints-empty"), loadMore = $("saints-load-more");
@@ -3135,7 +3142,7 @@
         <p>${esc(r.summary)}</p>
         <div class="saint-tags">${r.traditions.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
         <details><summary>Read profile &amp; research notes</summary>
-          <dl><dt>Recognition</dt><dd>${esc(r.recognition)}</dd><dt>Life and work / calendar evidence</dt><dd>${esc(r.history)}</dd>${r.researchStatus?'<dt>Research status</dt><dd>'+esc(r.researchStatus)+'</dd>':''}${r.biographyStatus?'<dt>Biography status</dt><dd>'+esc(r.biographyStatus)+'</dd>':''}<dt>Roles</dt><dd>${esc(r.roles.join(", "))}</dd><dt>Commemoration</dt><dd>${esc(r.feast)}</dd><dt>Other names</dt><dd>${esc(r.aliases.join("; "))}</dd></dl>
+          <dl><dt>Recognition</dt><dd>${esc(r.recognition)}</dd>${r.biography?'<dt>Biography</dt><dd>'+esc(r.biography)+'</dd>':''}<dt>Life and work / calendar evidence</dt><dd>${esc(r.history)}</dd>${r.researchStatus?'<dt>Research status</dt><dd>'+esc(r.researchStatus)+'</dd>':''}${r.biographyStatus?'<dt>Biography status</dt><dd>'+esc(r.biographyStatus)+'</dd>':''}<dt>Roles</dt><dd>${esc(r.roles.join(", "))}</dd><dt>Commemoration</dt><dd>${esc(r.feast)}</dd><dt>Other names</dt><dd>${esc(r.aliases.join("; "))}</dd></dl>
           <div class="saint-source-links"><strong>Source links and research starting points</strong>${r.sources.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join("")}</div>
         </details>
       </article>`).join("");
